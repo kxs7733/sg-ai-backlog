@@ -53,17 +53,17 @@
 </head>
 <body>
     <h1>SG AI Projects Backlog</h1>
-    <p class="subtitle">Total Impact: $2,977,747/yr | Live Projects: $2,246,182/yr <span class="highlight-total" id="highlight-total"></span></p>
-    <p style="text-align:center;color:#9ca3af;font-size:11px;margin-bottom:10px;">last updated 30112026 06:22 hrs</p>
+    <p class="subtitle">Total Impact: $3,082,496/yr | Live Projects: $2,256,476/yr <span class="highlight-total" id="highlight-total"></span></p>
+    <p style="text-align:center;color:#9ca3af;font-size:11px;margin-bottom:10px;">last updated 01122026 14:17 hrs</p>
 
     <div class="filter-bar">
         <label for="domain-filter">Filter by Domain:</label>
         <select id="domain-filter" onchange="filterDomain(this.value)">
             <option value="all">All Domains</option>
             <option value="SPX">SPX (23 projects, $706,648/yr, Live: $638,488)</option>
-            <option value="OPS">OPS (63 projects, $704,117/yr, Live: $524,480)</option>
-            <option value="MKT">MKT (78 projects, $555,833/yr, Live: $421,889)</option>
-            <option value="BD">BD (69 projects, $373,577/yr, Live: $206,165)</option>
+            <option value="OPS">OPS (64 projects, $705,404/yr, Live: $530,524)</option>
+            <option value="MKT">MKT (78 projects, $574,435/yr, Live: $426,139)</option>
+            <option value="BD">BD (70 projects, $458,437/yr, Live: $206,165)</option>
             <option value="SBS">SBS (11 projects, $326,525/yr, Live: $292,685)</option>
             <option value="WH">WH (19 projects, $310,687/yr, Live: $162,115)</option>
             <option value="Product">Product (1 projects, $360/yr, Live: $360)</option>
@@ -72,9 +72,9 @@
     </div>
     <div class="legend" id="legend">
 <div class="legend-item" data-domain="SPX"><div class="legend-color" style="background:#f97316"></div>SPX ($706,648/yr, Live: $638,488, 23 projects)</div>
-<div class="legend-item" data-domain="OPS"><div class="legend-color" style="background:#3b82f6"></div>OPS ($704,117/yr, Live: $524,480, 63 projects)</div>
-<div class="legend-item" data-domain="MKT"><div class="legend-color" style="background:#8b5cf6"></div>MKT ($555,833/yr, Live: $421,889, 78 projects)</div>
-<div class="legend-item" data-domain="BD"><div class="legend-color" style="background:#10b981"></div>BD ($373,577/yr, Live: $206,165, 69 projects)</div>
+<div class="legend-item" data-domain="OPS"><div class="legend-color" style="background:#3b82f6"></div>OPS ($705,404/yr, Live: $530,524, 64 projects)</div>
+<div class="legend-item" data-domain="MKT"><div class="legend-color" style="background:#8b5cf6"></div>MKT ($574,435/yr, Live: $426,139, 78 projects)</div>
+<div class="legend-item" data-domain="BD"><div class="legend-color" style="background:#10b981"></div>BD ($458,437/yr, Live: $206,165, 70 projects)</div>
 <div class="legend-item" data-domain="SBS"><div class="legend-color" style="background:#6b7280"></div>SBS ($326,525/yr, Live: $292,685, 11 projects)</div>
 <div class="legend-item" data-domain="WH"><div class="legend-color" style="background:#6366f1"></div>WH ($310,687/yr, Live: $162,115, 19 projects)</div>
 <div class="legend-item" data-domain="Product"><div class="legend-color" style="background:#ec4899"></div>Product ($360/yr, Live: $360, 1 projects)</div>
@@ -84,9 +84,9 @@
 <div class="header-row">
 <div class="header-cell" data-domain="status">Status</div>
 <div class="header-cell" data-domain="SPX">SPX<div class="impact">$706,648/yr (Live: $638,488)</div><div class="highlight-impact" id="hi-SPX"></div></div>
-<div class="header-cell" data-domain="OPS">OPS<div class="impact">$704,117/yr (Live: $524,480)</div><div class="highlight-impact" id="hi-OPS"></div></div>
-<div class="header-cell" data-domain="MKT">MKT<div class="impact">$555,833/yr (Live: $421,889)</div><div class="highlight-impact" id="hi-MKT"></div></div>
-<div class="header-cell" data-domain="BD">BD<div class="impact">$373,577/yr (Live: $206,165)</div><div class="highlight-impact" id="hi-BD"></div></div>
+<div class="header-cell" data-domain="OPS">OPS<div class="impact">$705,404/yr (Live: $530,524)</div><div class="highlight-impact" id="hi-OPS"></div></div>
+<div class="header-cell" data-domain="MKT">MKT<div class="impact">$574,435/yr (Live: $426,139)</div><div class="highlight-impact" id="hi-MKT"></div></div>
+<div class="header-cell" data-domain="BD">BD<div class="impact">$458,437/yr (Live: $206,165)</div><div class="highlight-impact" id="hi-BD"></div></div>
 <div class="header-cell" data-domain="SBS">SBS<div class="impact">$326,525/yr (Live: $292,685)</div><div class="highlight-impact" id="hi-SBS"></div></div>
 <div class="header-cell" data-domain="WH">WH<div class="impact">$310,687/yr (Live: $162,115)</div><div class="highlight-impact" id="hi-WH"></div></div>
 <div class="header-cell" data-domain="Product">Product<div class="impact">$360/yr (Live: $360)</div><div class="highlight-impact" id="hi-Product"></div></div>
@@ -313,7 +313,7 @@
                 <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
             </div>
 </div>
-<div class="status-label" data-status="poc">POC <span class="count-badge" style="margin-left:5px">8</span></div>
+<div class="status-label" data-status="poc">POC <span class="count-badge" style="margin-left:5px">6</span></div>
 <div class="cell" data-domain="SPX" data-status="poc" style="background:#fef3c7">
 <div class="project" style="border-left-color:#f97316" data-impact="5760" data-domain="SPX" data-tooltip="To suggest fleet supervisors on driver replacement when driver absent to minimize human judgement and error" onclick="toggleHighlight(this)">
                 <div class="project-id">SGLLM08</div>
@@ -335,12 +335,6 @@
                 <div class="project-pic">Alan Leehw, Joel Lee</div>
                 <div class="project-impact">$30,000/yr <span class="project-eta">[ETA tbc]</span></div>
             </div>
-<div class="project" style="border-left-color:#3b82f6" data-impact="12870" data-domain="OPS" data-tooltip="Automation bot to help identify, classify and assess all lost orders (forward/ return) to compensate seller or reimbursement buyer & do wallet adjustment" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM253</div>
-                <div class="project-name">Seller Compensation & Buyer Reimbursement Automation</div>
-                <div class="project-pic">Syaeirra Nasruddin, Iryani Ghani</div>
-                <div class="project-impact">$12,870/yr <span class="project-eta">[ETA:31 Oct 26]</span></div>
-            </div>
 <div class="project" style="border-left-color:#3b82f6" data-impact="5928" data-domain="OPS" data-tooltip="AI tool to QC photo proof + dashboard tracking of RR invalid ePOOH due to buyer's fault" onclick="toggleHighlight(this)">
                 <div class="project-id">SGLLM147</div>
                 <div class="project-name">RR ePOOH Validator</div>
@@ -352,12 +346,6 @@
                 <div class="project-name">Off Platform Redirection</div>
                 <div class="project-pic">Weilin Ho</div>
                 <div class="project-impact">$3,520/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#3b82f6" data-impact="2808" data-domain="OPS" data-tooltip="Bot dashboard to run simulation for Campaign Planning which includes NDD Cap, Late Rate target, CDT Extension based on agreed model & actual historical data" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM277</div>
-                <div class="project-name">Logs Campaign Planning Simulator</div>
-                <div class="project-pic">Cheryl Chin</div>
-                <div class="project-impact">$2,808/yr <span class="project-eta">[ETA:4 Dec 26]</span></div>
             </div>
 </div>
 <div class="cell" data-domain="MKT" data-status="poc" style="background:#fef3c7">
@@ -406,11 +394,11 @@
             </div>
 </div>
 <div class="cell" data-domain="OPS" data-status="design-and-build" style="background:#dbeafe">
-<div class="project" style="border-left-color:#3b82f6" data-impact="8870" data-domain="OPS" data-tooltip="To improve on text/keyword detection for shop impersonation case. Use offcial store database to detect brand name permutations and keyword variations" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM108</div>
-                <div class="project-name">Shop Impersonator Phase 1: Brand Name Recognition</div>
-                <div class="project-pic">Komalata Menon, Qaiyum S</div>
-                <div class="project-impact">$8,870/yr <span class="project-eta">[ETA:30 Sep 26]</span></div>
+<div class="project" style="border-left-color:#3b82f6" data-impact="12870" data-domain="OPS" data-tooltip="Automation bot to help identify, classify and assess all lost orders (forward/ return) to compensate seller or reimbursement buyer & do wallet adjustment" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM253</div>
+                <div class="project-name">Seller Compensation & Buyer Reimbursement Automation</div>
+                <div class="project-pic">Syaeirra Nasruddin, Iryani Ghani</div>
+                <div class="project-impact">$12,870/yr <span class="project-eta">[ETA:31 Dec 26]</span></div>
             </div>
 <div class="project" style="border-left-color:#3b82f6" data-impact="8870" data-domain="OPS" data-tooltip="To improve on image logo detection for shop impersonation case by implementing logo recognition and image similarity models to detect unauthorized brand logo usage." onclick="toggleHighlight(this)">
                 <div class="project-id">SGLLM109</div>
@@ -432,6 +420,12 @@
             </div>
 </div>
 <div class="cell" data-domain="MKT" data-status="design-and-build" style="background:#dbeafe">
+<div class="project" style="border-left-color:#8b5cf6" data-impact="14352" data-domain="MKT" data-tooltip="Currently, MKT team will have to coordinate with CS, Payments team and Product team for UID termination which fulfils condition, which takes up a lot of man hours > Bot will pull refund eligibility criteria for user, and process the refund/termination respectively. > Bot will also provide template r" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM276</div>
+                <div class="project-name">ShopeeVIP Auto Termination and Refund Bot</div>
+                <div class="project-pic">Fuqi Chia</div>
+                <div class="project-impact">$14,352/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
 <div class="project" style="border-left-color:#8b5cf6" data-impact="12480" data-domain="MKT" data-tooltip="The Homepage Banner Request Bot centralises and automates the end-to-end management of Homepage Banner requests, replacing manual calendar plotting and review.  > It automatically allocates BAU slots, provides MKT PICs with visibility of available slots through a calendar view, and allows them to su" onclick="toggleHighlight(this)">
                 <div class="project-id">SGLLM273</div>
                 <div class="project-name">Homepage Banners App</div>
@@ -456,19 +450,13 @@
                 <div class="project-pic">Amanda Lim</div>
                 <div class="project-impact">$2,880/yr <span class="project-eta">[ETA tbc]</span></div>
             </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="Currently, MKT team will have to coordinate with CS, Payments team and Product team for UID termination which fulfils condition, which takes up a lot of man hours > Bot will pull refund eligibility criteria for user, and process the refund/termination respectively. > Bot will also provide template r" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM276</div>
-                <div class="project-name">ShopeeVIP Auto Termination and Refund Bot</div>
-                <div class="project-pic">Fuqi Chia</div>
-                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
-            </div>
 </div>
 <div class="cell" data-domain="BD" data-status="design-and-build" style="background:#dbeafe">
-<div class="project" style="border-left-color:#10b981" data-impact="70329" data-domain="BD" data-tooltip="Developed to streamline and eliminate the manual effort involved in product price checking." onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM243</div>
-                <div class="project-name">Competitor Model Job</div>
-                <div class="project-pic">Yinzhi Chua</div>
-                <div class="project-impact">$70,329/yr <span class="project-eta">[ETA:30 Sep 26]</span></div>
+<div class="project" style="border-left-color:#10b981" data-impact="84860" data-domain="BD" data-tooltip="Compiles & cleans all streams data. Grade streams value & propose objective assets allocation" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM280</div>
+                <div class="project-name">Livestream Supply Consolidation Tool</div>
+                <div class="project-pic">Emily Tanjq</div>
+                <div class="project-impact">$84,860/yr <span class="project-eta">[ETA:31 Jan 27]</span></div>
             </div>
 <div class="project" style="border-left-color:#10b981" data-impact="9504" data-domain="BD" data-tooltip="Daily report and follow up with FBS specialist" onclick="toggleHighlight(this)">
                 <div class="project-id">SGLLM186</div>
@@ -557,7 +545,7 @@
 </div>
 <div class="cell" data-domain="BI" data-status="design-and-build" style="background:#dbeafe">
 </div>
-<div class="status-label" data-status="parallel-run">Parallel Run <span class="count-badge" style="margin-left:5px">8</span></div>
+<div class="status-label" data-status="parallel-run">Parallel Run <span class="count-badge" style="margin-left:5px">9</span></div>
 <div class="cell" data-domain="SPX" data-status="parallel-run" style="background:#d1fae5">
 <div class="project" style="border-left-color:#f97316" data-impact="24000" data-domain="SPX" data-tooltip="To help better check on driver's productivity using (1) parcels/hr (2) idling time" onclick="toggleHighlight(this)">
                 <div class="project-id">SGLLM63</div>
@@ -573,22 +561,28 @@
                 <div class="project-pic">Nurain Nadia</div>
                 <div class="project-impact">$15,058/yr <span class="project-eta">[ETA tbc]</span></div>
             </div>
-<div class="project" style="border-left-color:#3b82f6" data-impact="4055" data-domain="OPS" data-tooltip="Bot to analyse report of abuse due to buyer cancellation" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM166</div>
-                <div class="project-name">Buyer order cancellation abuse</div>
-                <div class="project-pic">Edison Tan</div>
-                <div class="project-impact">$4,055/yr <span class="project-eta">[ETA:30 Jul 26]</span></div>
+<div class="project" style="border-left-color:#3b82f6" data-impact="8870" data-domain="OPS" data-tooltip="To improve on text/keyword detection for shop impersonation case. Use offcial store database to detect brand name permutations and keyword variations" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM108</div>
+                <div class="project-name">Shop Impersonator Phase 1: Brand Name Recognition</div>
+                <div class="project-pic">Komalata Menon, Qaiyum S</div>
+                <div class="project-impact">$8,870/yr <span class="project-eta">[ETA:30 Sep 26]</span></div>
             </div>
-<div class="project" style="border-left-color:#3b82f6" data-impact="702" data-domain="OPS" data-tooltip="Generates a file to identify untrackable uParcel orders caused by incorrect seller Order IDs and check for related additional charges" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM247</div>
-                <div class="project-name">UParcel Seller Chargeback</div>
-                <div class="project-pic">Norlyn Aziz</div>
-                <div class="project-impact">$702/yr <span class="project-eta">[ETA:2 Oct 26]</span></div>
+<div class="project" style="border-left-color:#3b82f6" data-impact="2808" data-domain="OPS" data-tooltip="Bot dashboard to run simulation for Campaign Planning which includes NDD Cap, Late Rate target, CDT Extension based on agreed model & actual historical data" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM277</div>
+                <div class="project-name">Logs Campaign Planning Simulator</div>
+                <div class="project-pic">Cheryl Chin</div>
+                <div class="project-impact">$2,808/yr <span class="project-eta">[ETA:4 Dec 26]</span></div>
             </div>
 </div>
 <div class="cell" data-domain="MKT" data-status="parallel-run" style="background:#d1fae5">
 </div>
 <div class="cell" data-domain="BD" data-status="parallel-run" style="background:#d1fae5">
+<div class="project" style="border-left-color:#10b981" data-impact="70329" data-domain="BD" data-tooltip="Developed to streamline and eliminate the manual effort involved in product price checking." onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM243</div>
+                <div class="project-name">Competitor Model Job</div>
+                <div class="project-pic">Yinzhi Chua</div>
+                <div class="project-impact">$70,329/yr <span class="project-eta">[ETA:30 Sep 26]</span></div>
+            </div>
 </div>
 <div class="cell" data-domain="SBS" data-status="parallel-run" style="background:#d1fae5">
 </div>
@@ -622,7 +616,7 @@
                 <div class="project-impact"> <span class="project-eta">[ETA:1 Oct 25]</span></div>
             </div>
 </div>
-<div class="status-label" data-status="live">Live <span class="count-badge" style="margin-left:5px">150</span></div>
+<div class="status-label" data-status="live">Live <span class="count-badge" style="margin-left:5px">153</span></div>
 <div class="cell" data-domain="SPX" data-status="live" style="background:#bbf7d0">
 <div class="project" style="border-left-color:#f97316" data-impact="360000" data-domain="SPX" data-tooltip="Problem Statement: Every month around 1300+ parcels are being lost due to damaged/missing labels, miswritten TNs. Manual recovery efforts are time consuming and only yield a 20% to 30% success rate, leading to significant loss. SPX compensates buyers and seller for all these lost parcels.  Solution:" onclick="toggleHighlight(this)">
                 <div class="project-id">SGLLM117</div>
@@ -806,6 +800,12 @@
                 <div class="project-pic">Weilin Ho</div>
                 <div class="project-impact">$4,118/yr</div>
             </div>
+<div class="project" style="border-left-color:#3b82f6" data-impact="4055" data-domain="OPS" data-tooltip="Bot to analyse report of abuse due to buyer cancellation" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM166</div>
+                <div class="project-name">Buyer order cancellation abuse</div>
+                <div class="project-pic">Edison Tan</div>
+                <div class="project-impact">$4,055/yr</div>
+            </div>
 <div class="project" style="border-left-color:#3b82f6" data-impact="3720" data-domain="OPS" data-tooltip="Rule based Bot that helps on validating Seller's appeal on listings due to counterfeit reasoning by - checking seller's uploaded proofs i.e: invoices, LOA" onclick="toggleHighlight(this)">
                 <div class="project-id">SGLLM79</div>
                 <div class="project-name">Counterfeit Whitelist Appeal Review</div>
@@ -842,6 +842,12 @@
                 <div class="project-pic">Justin Cheng</div>
                 <div class="project-impact">$1,572/yr</div>
             </div>
+<div class="project" style="border-left-color:#3b82f6" data-impact="1287" data-domain="OPS" data-tooltip="extended version of SGLLM169 - auto-upload file for SBD/ ACL extension" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM279</div>
+                <div class="project-name">Elise: SBD Extension Bot</div>
+                <div class="project-pic">Norlyn Aziz</div>
+                <div class="project-impact">$1,287/yr</div>
+            </div>
 <div class="project" style="border-left-color:#3b82f6" data-impact="929" data-domain="OPS" data-tooltip="To check seller submitted requeset to opt-out from Next Day Delivery programme. Cases are reviewed manually from A-Z which can be optimised with AI + formula automation" onclick="toggleHighlight(this)">
                 <div class="project-id">SGLLM159</div>
                 <div class="project-name">NDD Opt-Out Reviewer</div>
@@ -859,6 +865,12 @@
                 <div class="project-name">Spam Image Review Rating</div>
                 <div class="project-pic">Giaing Yap, Aisyah Yusof</div>
                 <div class="project-impact">$922/yr</div>
+            </div>
+<div class="project" style="border-left-color:#3b82f6" data-impact="702" data-domain="OPS" data-tooltip="Generates a file to identify untrackable uParcel orders caused by incorrect seller Order IDs and check for related additional charges" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM247</div>
+                <div class="project-name">UParcel Seller Chargeback</div>
+                <div class="project-pic">Norlyn Aziz</div>
+                <div class="project-impact">$702/yr</div>
             </div>
 <div class="project" style="border-left-color:#3b82f6" data-impact="468" data-domain="OPS" data-tooltip="Bot to check all eligibility of NDD 2Wave onboarding & prepare files & upload for user whitelist onboard/offboard, pickup window updates, drop-off whitelist based on defined criteria" onclick="toggleHighlight(this)">
                 <div class="project-id">SGLLM246</div>
@@ -1017,6 +1029,12 @@
                 <div class="project-pic">Ruixuan Chea</div>
                 <div class="project-impact">$4,032/yr</div>
             </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="3962" data-domain="MKT" data-tooltip="A chrome extension that helps autofill shopee voucher details from a request sheet, directly into the Promo Admin Portal  -Voucher display settings are excluded from the mass template, hence ops team have to manually key in the voucher details into the portal individiually. This extension helps to a" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM200</div>
+                <div class="project-name">MOPs Autofiller Chrome Extension</div>
+                <div class="project-pic">Anis Azmi, Aming Nabi</div>
+                <div class="project-impact">$3,962/yr</div>
+            </div>
 <div class="project" style="border-left-color:#8b5cf6" data-impact="3744" data-domain="MKT" data-tooltip="Weekly chase for RMs to input vouchers & deals for FBS Wed" onclick="toggleHighlight(this)">
                 <div class="project-id">SGLLM116</div>
                 <div class="project-name">FBS Wed Chaser Bot</div>
@@ -1113,15 +1131,11 @@
                 <div class="project-pic">Claire Chiew</div>
                 <div class="project-impact">$500/yr</div>
             </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="A chrome extension that helps autofill shopee voucher details from a request sheet, directly into the Promo Admin Portal  -Voucher display settings are excluded from the mass template, hence ops team have to manually key in the voucher details into the portal individiually. This extension helps to a" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM200</div>
-                <div class="project-name">MOPs Autofiller Chrome Extension</div>
-                <div class="project-pic">Anis Azmi, Aming Nabi</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="To automate ShopeeVIP invoice creation for CS/MKT  > Bot will pull user's subscription details, fill in, and create a PDF copy of invoice" onclick="toggleHighlight(this)">
+<div class="project" style="border-left-color:#8b5cf6" data-impact="288" data-domain="MKT" data-tooltip="To automate ShopeeVIP invoice creation for CS/MKT  > Bot will pull user's subscription details, fill in, and create a PDF copy of invoice" onclick="toggleHighlight(this)">
                 <div class="project-id">SGLLM275</div>
                 <div class="project-name">ShopeeVIP Invoice Bot</div>
                 <div class="project-pic">Fuqi Chia</div>
+                <div class="project-impact">$288/yr</div>
             </div>
 </div>
 <div class="cell" data-domain="BD" data-status="live" style="background:#bbf7d0">
