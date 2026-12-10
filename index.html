@@ -53,16 +53,16 @@
 </head>
 <body>
     <h1>SG AI Projects Backlog</h1>
-    <p class="subtitle">Total Impact: $3,071,388/yr | Live Projects: $2,266,752/yr <span class="highlight-total" id="highlight-total"></span></p>
-    <p style="text-align:center;color:#9ca3af;font-size:11px;margin-bottom:10px;">last updated 09122026 09:30 hrs</p>
+    <p class="subtitle">Total Impact: $6,414,290/yr | Live Projects: $2,330,688/yr <span class="highlight-total" id="highlight-total"></span></p>
+    <p style="text-align:center;color:#9ca3af;font-size:11px;margin-bottom:10px;">last updated 10122026 14:00 hrs</p>
 
     <div class="filter-bar">
         <label for="domain-filter">Filter by Domain:</label>
         <select id="domain-filter" onchange="filterDomain(this.value)">
             <option value="all">All Domains</option>
+            <option value="MKT">MKT (79 projects, $3,917,337/yr, Live: $490,075)</option>
             <option value="SPX">SPX (23 projects, $706,648/yr, Live: $638,488)</option>
             <option value="OPS">OPS (64 projects, $705,404/yr, Live: $530,524)</option>
-            <option value="MKT">MKT (78 projects, $574,435/yr, Live: $426,139)</option>
             <option value="BD">BD (71 projects, $447,329/yr, Live: $216,441)</option>
             <option value="SBS">SBS (11 projects, $326,525/yr, Live: $292,685)</option>
             <option value="WH">WH (19 projects, $310,687/yr, Live: $162,115)</option>
@@ -71,9 +71,9 @@
         </select>
     </div>
     <div class="legend" id="legend">
+<div class="legend-item" data-domain="MKT"><div class="legend-color" style="background:#8b5cf6"></div>MKT ($3,917,337/yr, Live: $490,075, 79 projects)</div>
 <div class="legend-item" data-domain="SPX"><div class="legend-color" style="background:#f97316"></div>SPX ($706,648/yr, Live: $638,488, 23 projects)</div>
 <div class="legend-item" data-domain="OPS"><div class="legend-color" style="background:#3b82f6"></div>OPS ($705,404/yr, Live: $530,524, 64 projects)</div>
-<div class="legend-item" data-domain="MKT"><div class="legend-color" style="background:#8b5cf6"></div>MKT ($574,435/yr, Live: $426,139, 78 projects)</div>
 <div class="legend-item" data-domain="BD"><div class="legend-color" style="background:#10b981"></div>BD ($447,329/yr, Live: $216,441, 71 projects)</div>
 <div class="legend-item" data-domain="SBS"><div class="legend-color" style="background:#6b7280"></div>SBS ($326,525/yr, Live: $292,685, 11 projects)</div>
 <div class="legend-item" data-domain="WH"><div class="legend-color" style="background:#6366f1"></div>WH ($310,687/yr, Live: $162,115, 19 projects)</div>
@@ -83,9 +83,9 @@
 <div class="board" id="board" style="grid-template-columns: 100px repeat(8, minmax(150px, 1fr));">
 <div class="header-row">
 <div class="header-cell" data-domain="status">Status</div>
+<div class="header-cell" data-domain="MKT">MKT<div class="impact">$3,917,337/yr (Live: $490,075)</div><div class="highlight-impact" id="hi-MKT"></div></div>
 <div class="header-cell" data-domain="SPX">SPX<div class="impact">$706,648/yr (Live: $638,488)</div><div class="highlight-impact" id="hi-SPX"></div></div>
 <div class="header-cell" data-domain="OPS">OPS<div class="impact">$705,404/yr (Live: $530,524)</div><div class="highlight-impact" id="hi-OPS"></div></div>
-<div class="header-cell" data-domain="MKT">MKT<div class="impact">$574,435/yr (Live: $426,139)</div><div class="highlight-impact" id="hi-MKT"></div></div>
 <div class="header-cell" data-domain="BD">BD<div class="impact">$447,329/yr (Live: $216,441)</div><div class="highlight-impact" id="hi-BD"></div></div>
 <div class="header-cell" data-domain="SBS">SBS<div class="impact">$326,525/yr (Live: $292,685)</div><div class="highlight-impact" id="hi-SBS"></div></div>
 <div class="header-cell" data-domain="WH">WH<div class="impact">$310,687/yr (Live: $162,115)</div><div class="highlight-impact" id="hi-WH"></div></div>
@@ -93,6 +93,110 @@
 <div class="header-cell" data-domain="BI">BI<div class="impact">$0/yr (Live: $0)</div><div class="highlight-impact" id="hi-BI"></div></div>
 </div>
 <div class="status-label" data-status="to-start">To Start <span class="count-badge" style="margin-left:5px">33</span></div>
+<div class="cell" data-domain="MKT" data-status="to-start" style="background:#f3f4f6">
+<div class="project" style="border-left-color:#8b5cf6" data-impact="14976" data-domain="MKT" data-tooltip="Automate the identification and curation of relevant creators across TikTok and Instagram, generating a dynamic “hitlist” based on predefined criteria (e.g. follower count, content category, audience profile). This aims to replace manual scraping efforts and enable faster, more scalable creator sour" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM133</div>
+                <div class="project-name">Affiliates IG/TT Scraping</div>
+                <div class="project-pic">Emmersen Nicola</div>
+                <div class="project-impact">$14,976/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="3120" data-domain="MKT" data-tooltip="- Check if URL aligns with Brand / Campaign - If doesnt align, send a message to PIC through Seatalk" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM142</div>
+                <div class="project-name">[PN] URL Matching</div>
+                <div class="project-pic">Calista Chiakt</div>
+                <div class="project-impact">$3,120/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="3120" data-domain="MKT" data-tooltip="- Image recognition to check if icon image matches brand / campaign - If doesnt match, send a message to PIC through Seatalk" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM143</div>
+                <div class="project-name">[PN] Icon Matching</div>
+                <div class="project-pic">Calista Chiakt</div>
+                <div class="project-impact">$3,120/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="2880" data-domain="MKT" data-tooltip="To score and tag CR difficulty level >> reduce time taken for leads to manually score" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM156</div>
+                <div class="project-name">CR difficulty grading assistant</div>
+                <div class="project-pic">Najihah Ruslan</div>
+                <div class="project-impact">$2,880/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="2880" data-domain="MKT" data-tooltip="To check CR brief completeness/missing info >> reduce time taken back and forth to correct briefs" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM157</div>
+                <div class="project-name">CR brief QC assistant</div>
+                <div class="project-pic">Najihah Ruslan</div>
+                <div class="project-impact">$2,880/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="2880" data-domain="MKT" data-tooltip="Deduplication of user lists is done to ensure that PNs are sent to as many users as possible, while keep to the limit of 4 PNs per user per day.   PN team will group PNs with similar content (e.g. beauty pushes) together, then deduplicate the provided userlists to ensure that a user will only receiv" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM158</div>
+                <div class="project-name">Userlist Deduplication Bot</div>
+                <div class="project-pic">Calista Chiakt</div>
+                <div class="project-impact">$2,880/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="2496" data-domain="MKT" data-tooltip="To direct the correct SOPs to CS based on enquiry category." onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM87</div>
+                <div class="project-name">Corporate Voucher CS Bot</div>
+                <div class="project-pic">Jinle Tan, Husna Alkhatib</div>
+                <div class="project-impact">$2,496/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="2016" data-domain="MKT" data-tooltip="AI Agent to generate weekly sentiment analysis of Shopee from compiled media summaries, which helps identify emerging trends, notable mentions, and potential reputational or operational risks." onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM118</div>
+                <div class="project-name">PR – Sentiment Analysis</div>
+                <div class="project-pic">Vanilla Wong</div>
+                <div class="project-impact">$2,016/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="To monitor and scrape competitors’ bank voucher activities during key campaigns (e.g. double-digit sales), and propose strategic mechanics for Shopee to effectively counter them." onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM124</div>
+                <div class="project-name">Bank Voucher Competitive Analysis</div>
+                <div class="project-pic">Husna Alkhatib</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="Track and monitor competitors' ad activity and mechanics offered by ad objectives (install, retargeting, search and branding). Ensure that we are ahead of competitors in terms of mechanics and SOV." onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM129</div>
+                <div class="project-name">Online Marketing Competitor Intelligence Monitoring</div>
+                <div class="project-pic">Kehui Then</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="Help CS agents to answer common FAQs for New Users - FAQs: (1) New User Voucher ineligibility, (2) New User Voucher reinstatement  AI agents to check users' orders and account status on order admin and user admin portals, and advise CS agents accordingly." onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM130</div>
+                <div class="project-name">New User CS Helper Bot</div>
+                <div class="project-pic">Nellie Limjj</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="To automate & optimise Video challenges evaluations based on userids, hashtag and time period so as to reduce manual manhours of downloading data and processing it on google sheets. Includes submission checks such as double hashtagging from other challenges, whether submission is static / GIF etc." onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM141</div>
+                <div class="project-name">Video Evaluation</div>
+                <div class="project-pic">Jerica Wongtx</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="- Devises initial survey questionairre based on brief - Shortlists respondents for interview - Sends out email to respondents and collates responses - Follow up emails for scheduling" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM144</div>
+                <div class="project-name">Immersion Bot (V1)</div>
+                <div class="project-pic">Trisstan Dodwell</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="Scrape YouTube videos and automatically identify brands that are featured/mentioned in the videos" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM154</div>
+                <div class="project-name">YouTube Brand Discovery</div>
+                <div class="project-pic">Pearlyn Teomw</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="- Bot to help plot out the campaign exposure plan and allocate a usual fixed set of homepage banners based on sequence (e.g. Main Microsite, Snack n Save, Livestream, Weekly Cadence) - Bot to identify where to read exposure plan for DHC, Pop Up, Skinny and plot directly on banners calendar  Exposure" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM173</div>
+                <div class="project-name">Campaign Exposure Planning and Banner Plotting</div>
+                <div class="project-pic">Huishi Liow</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="- Similar to PN approval bot, to review requests sent by MKT functions on seatalk to allocate into banners calendar based on # of slots available  Homepage Banners Cal: https://docs.google.com/spreadsheets/d/1VwLU0WBMpnzMl05d8QEiWqNPQWEbOxC-J1MWccL_ks4/edit?pli=1&gid=245831525#gid=245831525" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM175</div>
+                <div class="project-name">Homepage Request Approval </div>
+                <div class="project-pic">Jesslyn Sih</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="- Bot to create a new structured sheet based on MKT PICs requirements / selection - MKT PICs/interns to manually set up additional sections - MKT PICs/Interns to manually input relevant info into microsite sheet - AI agent to run completeness checks and flag missing fields  Microsite Working Sheet: " onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM176</div>
+                <div class="project-name">Microsite Nomination Sheet</div>
+                <div class="project-pic">Huishi Liow</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+</div>
 <div class="cell" data-domain="SPX" data-status="to-start" style="background:#f3f4f6">
 <div class="project" style="border-left-color:#f97316" data-impact="12000" data-domain="SPX" data-tooltip="Match NSS invoice with actual to be collected amount for payment status tracking" onclick="toggleHighlight(this)">
                 <div class="project-id">SGLLM78</div>
@@ -137,110 +241,6 @@
                 <div class="project-name">DMS Watchlist</div>
                 <div class="project-pic">Tanushri J, Adibah Yasin</div>
                 <div class="project-impact">$148/yr <span class="project-eta">[ETA:30 Jul 26]</span></div>
-            </div>
-</div>
-<div class="cell" data-domain="MKT" data-status="to-start" style="background:#f3f4f6">
-<div class="project" style="border-left-color:#8b5cf6" data-impact="14976" data-domain="MKT" data-tooltip="Automate the identification and curation of relevant creators across TikTok and Instagram, generating a dynamic “hitlist” based on predefined criteria (e.g. follower count, content category, audience profile). This aims to replace manual scraping efforts and enable faster, more scalable creator sour" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM133</div>
-                <div class="project-name">Affiliates IG/TT Scraping</div>
-                <div class="project-pic">Emmersen Nicola</div>
-                <div class="project-impact">$14,976/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="5760" data-domain="MKT" data-tooltip="Scrape YouTube videos and automatically identify brands that are featured/mentioned in the videos" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM154</div>
-                <div class="project-name">YouTube Brand Discovery</div>
-                <div class="project-pic">Pearlyn Teomw</div>
-                <div class="project-impact">$5,760/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="5184" data-domain="MKT" data-tooltip="- Bot to create a new structured sheet based on MKT PICs requirements / selection - MKT PICs/interns to manually set up additional sections - MKT PICs/Interns to manually input relevant info into microsite sheet - AI agent to run completeness checks and flag missing fields  Microsite Working Sheet: " onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM176</div>
-                <div class="project-name">Microsite Nomination Sheet</div>
-                <div class="project-pic">Huishi Liow</div>
-                <div class="project-impact">$5,184/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="3456" data-domain="MKT" data-tooltip="Track and monitor competitors' ad activity and mechanics offered by ad objectives (install, retargeting, search and branding). Ensure that we are ahead of competitors in terms of mechanics and SOV." onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM129</div>
-                <div class="project-name">Online Marketing Competitor Intelligence Monitoring</div>
-                <div class="project-pic">Kehui Then</div>
-                <div class="project-impact">$3,456/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="3456" data-domain="MKT" data-tooltip="- Bot to help plot out the campaign exposure plan and allocate a usual fixed set of homepage banners based on sequence (e.g. Main Microsite, Snack n Save, Livestream, Weekly Cadence) - Bot to identify where to read exposure plan for DHC, Pop Up, Skinny and plot directly on banners calendar  Exposure" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM173</div>
-                <div class="project-name">Campaign Exposure Planning and Banner Plotting</div>
-                <div class="project-pic">Huishi Liow</div>
-                <div class="project-impact">$3,456/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="3456" data-domain="MKT" data-tooltip="- Similar to PN approval bot, to review requests sent by MKT functions on seatalk to allocate into banners calendar based on # of slots available  Homepage Banners Cal: https://docs.google.com/spreadsheets/d/1VwLU0WBMpnzMl05d8QEiWqNPQWEbOxC-J1MWccL_ks4/edit?pli=1&gid=245831525#gid=245831525" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM175</div>
-                <div class="project-name">Homepage Request Approval </div>
-                <div class="project-pic">Jesslyn Sih</div>
-                <div class="project-impact">$3,456/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="3120" data-domain="MKT" data-tooltip="- Check if URL aligns with Brand / Campaign - If doesnt align, send a message to PIC through Seatalk" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM142</div>
-                <div class="project-name">[PN] URL Matching</div>
-                <div class="project-pic">Calista Chiakt</div>
-                <div class="project-impact">$3,120/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="3120" data-domain="MKT" data-tooltip="- Image recognition to check if icon image matches brand / campaign - If doesnt match, send a message to PIC through Seatalk" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM143</div>
-                <div class="project-name">[PN] Icon Matching</div>
-                <div class="project-pic">Calista Chiakt</div>
-                <div class="project-impact">$3,120/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="2880" data-domain="MKT" data-tooltip="Help CS agents to answer common FAQs for New Users - FAQs: (1) New User Voucher ineligibility, (2) New User Voucher reinstatement  AI agents to check users' orders and account status on order admin and user admin portals, and advise CS agents accordingly." onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM130</div>
-                <div class="project-name">New User CS Helper Bot</div>
-                <div class="project-pic">Nellie Limjj</div>
-                <div class="project-impact">$2,880/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="2880" data-domain="MKT" data-tooltip="To score and tag CR difficulty level >> reduce time taken for leads to manually score" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM156</div>
-                <div class="project-name">CR difficulty grading assistant</div>
-                <div class="project-pic">Najihah Ruslan</div>
-                <div class="project-impact">$2,880/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="2880" data-domain="MKT" data-tooltip="To check CR brief completeness/missing info >> reduce time taken back and forth to correct briefs" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM157</div>
-                <div class="project-name">CR brief QC assistant</div>
-                <div class="project-pic">Najihah Ruslan</div>
-                <div class="project-impact">$2,880/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="2880" data-domain="MKT" data-tooltip="Deduplication of user lists is done to ensure that PNs are sent to as many users as possible, while keep to the limit of 4 PNs per user per day.   PN team will group PNs with similar content (e.g. beauty pushes) together, then deduplicate the provided userlists to ensure that a user will only receiv" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM158</div>
-                <div class="project-name">Userlist Deduplication Bot</div>
-                <div class="project-pic">Calista Chiakt</div>
-                <div class="project-impact">$2,880/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="2496" data-domain="MKT" data-tooltip="To direct the correct SOPs to CS based on enquiry category." onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM87</div>
-                <div class="project-name">Corporate Voucher CS Bot</div>
-                <div class="project-pic">Jinle Tan, Husna Alkhatib</div>
-                <div class="project-impact">$2,496/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="2496" data-domain="MKT" data-tooltip="To monitor and scrape competitors’ bank voucher activities during key campaigns (e.g. double-digit sales), and propose strategic mechanics for Shopee to effectively counter them." onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM124</div>
-                <div class="project-name">Bank Voucher Competitive Analysis</div>
-                <div class="project-pic">Husna Alkhatib</div>
-                <div class="project-impact">$2,496/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="2496" data-domain="MKT" data-tooltip="To automate & optimise Video challenges evaluations based on userids, hashtag and time period so as to reduce manual manhours of downloading data and processing it on google sheets. Includes submission checks such as double hashtagging from other challenges, whether submission is static / GIF etc." onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM141</div>
-                <div class="project-name">Video Evaluation</div>
-                <div class="project-pic">Jerica Wongtx</div>
-                <div class="project-impact">$2,496/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="2304" data-domain="MKT" data-tooltip="- Devises initial survey questionairre based on brief - Shortlists respondents for interview - Sends out email to respondents and collates responses - Follow up emails for scheduling" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM144</div>
-                <div class="project-name">Immersion Bot (V1)</div>
-                <div class="project-pic">Trisstan Dodwell</div>
-                <div class="project-impact">$2,304/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="2016" data-domain="MKT" data-tooltip="AI Agent to generate weekly sentiment analysis of Shopee from compiled media summaries, which helps identify emerging trends, notable mentions, and potential reputational or operational risks." onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM118</div>
-                <div class="project-name">PR – Sentiment Analysis</div>
-                <div class="project-pic">Vanilla Wong</div>
-                <div class="project-impact">$2,016/yr <span class="project-eta">[ETA tbc]</span></div>
             </div>
 </div>
 <div class="cell" data-domain="BD" data-status="to-start" style="background:#f3f4f6">
@@ -308,6 +308,14 @@
             </div>
 </div>
 <div class="status-label" data-status="poc">POC <span class="count-badge" style="margin-left:5px">6</span></div>
+<div class="cell" data-domain="MKT" data-status="poc" style="background:#fef3c7">
+<div class="project" style="border-left-color:#8b5cf6" data-impact="1728" data-domain="MKT" data-tooltip="AI to generate multiple campaign titles, taglines, and collection names aligned with objectives and seasonality. (i) Adapt tone (fun, premium, urgent) and avoids repetition across campaigns. (ii) Suggest engaging titles using trending keywords, past campaigns, and consumer search data. (iii) Support" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM42</div>
+                <div class="project-name">Thematic Ideation Generator</div>
+                <div class="project-pic">Julian Chan</div>
+                <div class="project-impact">$1,728/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+</div>
 <div class="cell" data-domain="SPX" data-status="poc" style="background:#fef3c7">
 <div class="project" style="border-left-color:#f97316" data-impact="5760" data-domain="SPX" data-tooltip="To suggest fleet supervisors on driver replacement when driver absent to minimize human judgement and error" onclick="toggleHighlight(this)">
                 <div class="project-id">SGLLM08</div>
@@ -342,14 +350,6 @@
                 <div class="project-impact">$3,520/yr <span class="project-eta">[ETA tbc]</span></div>
             </div>
 </div>
-<div class="cell" data-domain="MKT" data-status="poc" style="background:#fef3c7">
-<div class="project" style="border-left-color:#8b5cf6" data-impact="1728" data-domain="MKT" data-tooltip="AI to generate multiple campaign titles, taglines, and collection names aligned with objectives and seasonality. (i) Adapt tone (fun, premium, urgent) and avoids repetition across campaigns. (ii) Suggest engaging titles using trending keywords, past campaigns, and consumer search data. (iii) Support" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM42</div>
-                <div class="project-name">Thematic Ideation Generator</div>
-                <div class="project-pic">Julian Chan</div>
-                <div class="project-impact">$1,728/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-</div>
 <div class="cell" data-domain="BD" data-status="poc" style="background:#fef3c7">
 </div>
 <div class="cell" data-domain="SBS" data-status="poc" style="background:#fef3c7">
@@ -360,7 +360,45 @@
 </div>
 <div class="cell" data-domain="BI" data-status="poc" style="background:#fef3c7">
 </div>
-<div class="status-label" data-status="design-and-build">Design & Build <span class="count-badge" style="margin-left:5px">27</span></div>
+<div class="status-label" data-status="design-and-build">Design & Build <span class="count-badge" style="margin-left:5px">28</span></div>
+<div class="cell" data-domain="MKT" data-status="design-and-build" style="background:#dbeafe">
+<div class="project" style="border-left-color:#8b5cf6" data-impact="3344016" data-domain="MKT" data-tooltip="Currently, MKT team will have to coordinate with CS, Payments team and Product team for UID termination which fulfils condition, which takes up a lot of man hours > Bot will pull refund eligibility criteria for user, and process the refund/termination respectively. > Bot will also provide template r" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM276</div>
+                <div class="project-name">ShopeeVIP Auto Termination and Refund Bot</div>
+                <div class="project-pic">Fuqi Chia</div>
+                <div class="project-impact">$3,344,016/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="12480" data-domain="MKT" data-tooltip="The Homepage Banner Request Bot centralises and automates the end-to-end management of Homepage Banner requests, replacing manual calendar plotting and review.  > It automatically allocates BAU slots, provides MKT PICs with visibility of available slots through a calendar view, and allows them to su" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM273</div>
+                <div class="project-name">Homepage Banners App</div>
+                <div class="project-pic">Huishi Liow</div>
+                <div class="project-impact">$12,480/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="7862" data-domain="MKT" data-tooltip="Automatically send Seatalk notifcation to CR requestors once CR is marked as done on request sheet" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM282</div>
+                <div class="project-name">CR Notification Bot</div>
+                <div class="project-pic">Ruixuan Chea</div>
+                <div class="project-impact">$7,862/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="6240" data-domain="MKT" data-tooltip="Alert users that vouchers budget is running faster than expected to (i) manage risk if there was qty input error or (ii) users can top up and adjust accordingly" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM38</div>
+                <div class="project-name">Voucher Budget Monitoring Agent</div>
+                <div class="project-pic">Chianyee Ng</div>
+                <div class="project-impact">$6,240/yr <span class="project-eta">[ETA:30 Nov 25]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="4056" data-domain="MKT" data-tooltip="- Stage 1: To answer frequently asked questions about all games by CS agents - Stage 2: To help identify more complicated issues from users complaints and tag relevant RMs directly in Seatalk to check. e.g voucher issues, seller issues, missing product pages etc." onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM172</div>
+                <div class="project-name">Games CS Bot</div>
+                <div class="project-pic">Angeline Chong</div>
+                <div class="project-impact">$4,056/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="Track and monitor competitors' New User offerings (vouchers, free gift). Ensure that our New User incentives are competitive on BAU and Spike periods.  During crucial periods (ie. campaigns), to compile NU offerings and update PICs in a SeaTalk chat.  1) Bot should highlight any changes in NU mechan" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM128</div>
+                <div class="project-name">New User Competitor Intelligence Monitoring</div>
+                <div class="project-pic">Nellie Limjj</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+</div>
 <div class="cell" data-domain="SPX" data-status="design-and-build" style="background:#dbeafe">
 <div class="project" style="border-left-color:#f97316" data-impact="12000" data-domain="SPX" data-tooltip="To audit check FM driver's POOH Existing regional GPT Screening logic: https://docs.google.com/presentation/d/19NINMwus6cshX5SVqiM69yxBCV1q9lfELGfsEQqwCK4/edit?slide=id.g36bc38c9eaa_0_23#slide=id.g36bc38c9eaa_0_23" onclick="toggleHighlight(this)">
                 <div class="project-id">SGLLM165</div>
@@ -411,38 +449,6 @@
                 <div class="project-name">BSC Channels Ramp-up</div>
                 <div class="project-pic">Huijia Teh</div>
                 <div class="project-impact">$1,872/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-</div>
-<div class="cell" data-domain="MKT" data-status="design-and-build" style="background:#dbeafe">
-<div class="project" style="border-left-color:#8b5cf6" data-impact="14352" data-domain="MKT" data-tooltip="Currently, MKT team will have to coordinate with CS, Payments team and Product team for UID termination which fulfils condition, which takes up a lot of man hours > Bot will pull refund eligibility criteria for user, and process the refund/termination respectively. > Bot will also provide template r" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM276</div>
-                <div class="project-name">ShopeeVIP Auto Termination and Refund Bot</div>
-                <div class="project-pic">Fuqi Chia</div>
-                <div class="project-impact">$14,352/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="12480" data-domain="MKT" data-tooltip="The Homepage Banner Request Bot centralises and automates the end-to-end management of Homepage Banner requests, replacing manual calendar plotting and review.  > It automatically allocates BAU slots, provides MKT PICs with visibility of available slots through a calendar view, and allows them to su" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM273</div>
-                <div class="project-name">Homepage Banners App</div>
-                <div class="project-pic">Huishi Liow</div>
-                <div class="project-impact">$12,480/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="6240" data-domain="MKT" data-tooltip="Alert users that vouchers budget is running faster than expected to (i) manage risk if there was qty input error or (ii) users can top up and adjust accordingly" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM38</div>
-                <div class="project-name">Voucher Budget Monitoring Agent</div>
-                <div class="project-pic">Chianyee Ng</div>
-                <div class="project-impact">$6,240/yr <span class="project-eta">[ETA:30 Nov 25]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="4056" data-domain="MKT" data-tooltip="- Stage 1: To answer frequently asked questions about all games by CS agents - Stage 2: To help identify more complicated issues from users complaints and tag relevant RMs directly in Seatalk to check. e.g voucher issues, seller issues, missing product pages etc." onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM172</div>
-                <div class="project-name">Games CS Bot</div>
-                <div class="project-pic">Angeline Chong</div>
-                <div class="project-impact">$4,056/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="2880" data-domain="MKT" data-tooltip="Track and monitor competitors' New User offerings (vouchers, free gift). Ensure that our New User incentives are competitive on BAU and Spike periods.  During crucial periods (ie. campaigns), to compile NU offerings and update PICs in a SeaTalk chat.  1) Bot should highlight any changes in NU mechan" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM128</div>
-                <div class="project-name">New User Competitor Intelligence Monitoring</div>
-                <div class="project-pic">Nellie Limjj</div>
-                <div class="project-impact">$2,880/yr <span class="project-eta">[ETA tbc]</span></div>
             </div>
 </div>
 <div class="cell" data-domain="BD" data-status="design-and-build" style="background:#dbeafe">
@@ -540,6 +546,8 @@
 <div class="cell" data-domain="BI" data-status="design-and-build" style="background:#dbeafe">
 </div>
 <div class="status-label" data-status="parallel-run">Parallel Run <span class="count-badge" style="margin-left:5px">9</span></div>
+<div class="cell" data-domain="MKT" data-status="parallel-run" style="background:#d1fae5">
+</div>
 <div class="cell" data-domain="SPX" data-status="parallel-run" style="background:#d1fae5">
 <div class="project" style="border-left-color:#f97316" data-impact="24000" data-domain="SPX" data-tooltip="To help better check on driver's productivity using (1) parcels/hr (2) idling time" onclick="toggleHighlight(this)">
                 <div class="project-id">SGLLM63</div>
@@ -567,8 +575,6 @@
                 <div class="project-pic">Cheryl Chin</div>
                 <div class="project-impact">$2,808/yr <span class="project-eta">[ETA:4 Dec 26]</span></div>
             </div>
-</div>
-<div class="cell" data-domain="MKT" data-status="parallel-run" style="background:#d1fae5">
 </div>
 <div class="cell" data-domain="BD" data-status="parallel-run" style="background:#d1fae5">
 <div class="project" style="border-left-color:#10b981" data-impact="70329" data-domain="BD" data-tooltip="Developed to streamline and eliminate the manual effort involved in product price checking." onclick="toggleHighlight(this)">
@@ -611,6 +617,199 @@
             </div>
 </div>
 <div class="status-label" data-status="live">Live <span class="count-badge" style="margin-left:5px">155</span></div>
+<div class="cell" data-domain="MKT" data-status="live" style="background:#bbf7d0">
+<div class="project" style="border-left-color:#8b5cf6" data-impact="139776" data-domain="MKT" data-tooltip="To help notify Seatalk PICs when brands have been successfully matched with creators. Details included in the message: 1. Creator Name 2. Stream Date & Time  3. Creator Delivery Address  4. Latest Delivery Date  To help compile the list of confirmed streams for each creator so that Seatalk PICs can " onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM64</div>
+                <div class="project-name">LS Brand Matching & Anchor Brand Match</div>
+                <div class="project-pic">Szeinn Tan</div>
+                <div class="project-impact">$139,776/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="67392" data-domain="MKT" data-tooltip="An automated scheduling system that enables talent managers to efficiently view, select, and confirm livestream time slots for creators." onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM82</div>
+                <div class="project-name">Livestream Matching (Match Creator to Brand directly via schedule)</div>
+                <div class="project-pic">Ian Kweekh, Kayla Angsq</div>
+                <div class="project-impact">$67,392/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="67104" data-domain="MKT" data-tooltip="To automate ShopeeVIP invoice creation for CS/MKT  > Bot will pull user's subscription details, fill in, and create a PDF copy of invoice" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM275</div>
+                <div class="project-name">ShopeeVIP Invoice Bot</div>
+                <div class="project-pic">Fuqi Chia</div>
+                <div class="project-impact">$67,104/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="62899" data-domain="MKT" data-tooltip="Track KOL postings with affiliate links on Instagram, to determine content supply." onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM67</div>
+                <div class="project-name">Post Scrapping on Instagram</div>
+                <div class="project-pic">Pearlyn Teomw</div>
+                <div class="project-impact">$62,899/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="22378" data-domain="MKT" data-tooltip="Automate and streamline the MYOps affiliate payment workflow, reducing manual operational effort while improving accuracy, traceability, and control over payment processing." onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM255</div>
+                <div class="project-name">SG Affiliates Payment Automation</div>
+                <div class="project-pic">Iylia Tanmx</div>
+                <div class="project-impact">$22,378/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="14976" data-domain="MKT" data-tooltip="Competitive intel triangulated through multiple sources. BPO has to do recurring manual checks on VC discount and quantity by channel and type with specific personalization" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM83</div>
+                <div class="project-name">Crawl data tool</div>
+                <div class="project-pic">Yingyi Swee</div>
+                <div class="project-impact">$14,976/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="14400" data-domain="MKT" data-tooltip="To send activation form for brands to submit to RMs (BD) through SeaTalk, then to periodically check that submission has been made. To remind RMs trhough seatalk if submission has not been made yet. - Agent check on upcoming BAU Activations/campaigns based on Mall Tracker - Agent to send out the act" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM65</div>
+                <div class="project-name">Brand Activation Submission Reminder Assistant</div>
+                <div class="project-pic">Julian Chan</div>
+                <div class="project-impact">$14,400/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="13824" data-domain="MKT" data-tooltip="Process: Currently, campaigns teams secures deals from BDs to run initiatives such as Loss Leads (once a month for doubles) and Brand Boxes (twice a month for doubles + 15MMS). Utilises manual checking for each nominated deal to ensure it meets the entry criteria; process is highly time-consuming du" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM145</div>
+                <div class="project-name">Deals Curation</div>
+                <div class="project-pic">Julian Chan, Yingyi Swee</div>
+                <div class="project-impact">$13,824/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="12480" data-domain="MKT" data-tooltip="Alert users that vouchers are fully used / close to fully used to  (i) manage risk if there was qty input error or (ii) users can top up and adjust accordingly" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM37</div>
+                <div class="project-name">Voucher Usage Monitoring Agent</div>
+                <div class="project-pic">Ruixuan Chea</div>
+                <div class="project-impact">$12,480/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="12480" data-domain="MKT" data-tooltip="1. Help CS agents to answer basic L1 question for affiliates - example: account status, payment timeline, payment approval  2. Update bot to answer  3. Shorten SLA + improves manpower efficiency" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM68</div>
+                <div class="project-name">Affiliate CS Bot</div>
+                <div class="project-pic">Pearlyn Teomw</div>
+                <div class="project-impact">$12,480/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="9984" data-domain="MKT" data-tooltip="Problem statement: Some livestream initiatives require brands to activate AMS for affiliate participation, but in cases where AMS is not enabled, affiliates do not receive commissions from both the brand and the platform. This leads to escalations to TMs, who must rely on manual download boards to c" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM115</div>
+                <div class="project-name">Livestream Payment Crawling</div>
+                <div class="project-pic">Bryantiong Jy</div>
+                <div class="project-impact">$9,984/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="6250" data-domain="MKT" data-tooltip="AI to help SeaTalk PICs on incomplete EDM submissions" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM36</div>
+                <div class="project-name">PN Reminder Assistant</div>
+                <div class="project-pic">Calista Chiakt</div>
+                <div class="project-impact">$6,250/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="6250" data-domain="MKT" data-tooltip="AI to help SeaTalk PICs on incomplete EDM submissions" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM43</div>
+                <div class="project-name">EDM Reminder Assistant</div>
+                <div class="project-pic">Calista Chiakt</div>
+                <div class="project-impact">$6,250/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="6240" data-domain="MKT" data-tooltip="1. Help CS agents to answer basic L1 question for VIP - example: VIP sign up time, VIP coins to be earned, Coins to be reinstated for partial cancellation 2. Update bot to answer  3. Shorten SLA + improves manpower efficiency" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM89</div>
+                <div class="project-name">VIP CS Bot</div>
+                <div class="project-pic">Fuqi Chia</div>
+                <div class="project-impact">$6,240/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="4032" data-domain="MKT" data-tooltip="Mass submit forms via Seatalk prompt after PNs are approved" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM199</div>
+                <div class="project-name">PN Form Submission Bot</div>
+                <div class="project-pic">Ruixuan Chea</div>
+                <div class="project-impact">$4,032/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="3962" data-domain="MKT" data-tooltip="A chrome extension that helps autofill shopee voucher details from a request sheet, directly into the Promo Admin Portal  -Voucher display settings are excluded from the mass template, hence ops team have to manually key in the voucher details into the portal individiually. This extension helps to a" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM200</div>
+                <div class="project-name">MOPs Autofiller Chrome Extension</div>
+                <div class="project-pic">Anis Azmi, Aming Nabi</div>
+                <div class="project-impact">$3,962/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="3744" data-domain="MKT" data-tooltip="Weekly chase for RMs to input vouchers & deals for FBS Wed" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM116</div>
+                <div class="project-name">FBS Wed Chaser Bot</div>
+                <div class="project-pic">Ruixuan Chea</div>
+                <div class="project-impact">$3,744/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="3456" data-domain="MKT" data-tooltip="Agent that tracks run rate of vouchers (Quota vs Actuals) from Voucher Playbook sheet - Campaign PIC to input voucher details - Agent to monitor and update vouchers quota and actual usage on a regular cadence (ideally every 10-15 mins) - Agent flag to PICs trhough seatalk on vouchers that are close " onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM134</div>
+                <div class="project-name">Voucher Performance Tracker</div>
+                <div class="project-pic">Julian Chan</div>
+                <div class="project-impact">$3,456/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="2880" data-domain="MKT" data-tooltip="PN Approvals are currently manual and done through Seatalk.   Bot will help to approve PNs based on our current booking volume (data stored on google sheet) by:  - Day - Send base per day - Monthly PN Limit" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM69</div>
+                <div class="project-name">PN Approval Bot</div>
+                <div class="project-pic">Chelsea Chuasy, Calista Chiakt</div>
+                <div class="project-impact">$2,880/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="2496" data-domain="MKT" data-tooltip="Bot to automate campaign submission reminders:   - To scan through submission sheet based on required submission deadline  - Identifies missing or incomplete submission  - Bot to automatically sends reminder messages in the respective group chat, tagging BD PIC before submission deadline  - Bot to h" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM197</div>
+                <div class="project-name">Daily 12PM Submission Reminder Assistant</div>
+                <div class="project-pic">Shireen Shum</div>
+                <div class="project-impact">$2,496/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="1728" data-domain="MKT" data-tooltip="Bot to send to one single group chat.  >Bot reminder assistant to check if all columns are submitted, and to flag RMs if details are not submitted accordingly. Similar in concept to Brand Activation Submission Reminder Assistant.  Concept wise will be similar to Brand Activation Submission Reminder " onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM136</div>
+                <div class="project-name">AB/BP Mastersheet and Submission Reminder Assistant</div>
+                <div class="project-pic">Julian Chan</div>
+                <div class="project-impact">$1,728/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="1728" data-domain="MKT" data-tooltip="Skinny Banners:  - Bot can help to pull the information based on exposure plan and plot it correctly on the figma sheet - PICs can help to check if campaigns have been plotted correctly alongside the details Skinny Banners FIGMA: https://docs.google.com/spreadsheets/d/1V3C6xKPyA3RBORyOfwYUxzNIODgwiz" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM174</div>
+                <div class="project-name">Figma Assets Plotting - Skinny Banners & Loss Leads</div>
+                <div class="project-pic">Huishi Liow</div>
+                <div class="project-impact">$1,728/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="1440" data-domain="MKT" data-tooltip="EP Assistant to help remind and bump RMs on EP & SSV Nominations" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM39</div>
+                <div class="project-name">EP Assistant - Reminder on EP & SSV nominations</div>
+                <div class="project-pic">Amanda Lim</div>
+                <div class="project-impact">$1,440/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="1440" data-domain="MKT" data-tooltip="1. Agent to check each row and check if all necessary cells have been completed.  2. Agent to highlight what cells are incomplete and ping respective MKT functions PIC to complete details. 3. Agent to ping in Homepage assets deployment (MKT x MKT Ops) ST Group Chat)  Mastersheets DHC: <LINK> Popup: " onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM137</div>
+                <div class="project-name">Homepage Asset Submission Reminder</div>
+                <div class="project-pic">Julian Chan</div>
+                <div class="project-impact">$1,440/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="1248" data-domain="MKT" data-tooltip="AI to read based on what type of package and dates, then auto-plot into Banners Calendar 1. Agent to consolidate all activations that need Mall Assets into a master sheet 2. Agent to plot the assets based on mastersheet into A-2 Mall Calendar, in particular this sheet <LINK> 3. Rule based approach t" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM155</div>
+                <div class="project-name">Mall Assets Plotting Assistant</div>
+                <div class="project-pic">Julian Chan</div>
+                <div class="project-impact">$1,248/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="1248" data-domain="MKT" data-tooltip="- Bot to detect which rows have mission info - Send daily reminders and tag PICs on SeaTalk with campaign name & list down what details are missing D-5 of live date" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM170</div>
+                <div class="project-name">Redirection Tasks Reminder Bot for both Spin & Farm</div>
+                <div class="project-pic">Angeline Chong</div>
+                <div class="project-impact">$1,248/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="1248" data-domain="MKT" data-tooltip="- Bot to send daily reminder to set up or QC to respective PICs D-3 of live date" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM171</div>
+                <div class="project-name">Redirection Tasks Set Up & QC reminder for both Spin & Farm</div>
+                <div class="project-pic">Ilhamsyah Chu</div>
+                <div class="project-impact">$1,248/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="1196" data-domain="MKT" data-tooltip="Bot monitors Request Tracker tab in SG Whatsapp Request tracker Google Sheet and prepares the required reminder messages for PICs in SeaTalk groupchat  #1: Monthly M+1 reminder > Send reminder on D25 of M0 (or preceding Friday if 25th falls on weekend) to PICs to provide required information by D28 " onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM274</div>
+                <div class="project-name">WA Request Reminder Bot</div>
+                <div class="project-pic">Nellie Limjj</div>
+                <div class="project-impact">$1,196/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="720" data-domain="MKT" data-tooltip="3 Reminder bots that triggers a chaser to RMs D-5 to D-1 before campaign date to get them to nominate more DDs and SSVs. This will also be helpful for SVIP as it ensures that early access has sufficient DDs and SSVs nominated" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM95</div>
+                <div class="project-name">15, 25, DD SSV DD Progress Check Bot</div>
+                <div class="project-pic">Ruixuan Chea</div>
+                <div class="project-impact">$720/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="576" data-domain="MKT" data-tooltip="CR submission reminder for campaigns >> weekly reminder bot for BC to submit CR briefs in time for 15/25/DD  essentially we want to create a reminder bot that will 1. Automatically crawl the BC CR request sheet 28D/21D/14D before the spike day  2. Check for a list of keywords such as &quot;Campaign " onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM138</div>
+                <div class="project-name">CR submission reminder bot</div>
+                <div class="project-pic">Chujyh Ting</div>
+                <div class="project-impact">$576/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="500" data-domain="MKT" data-tooltip="To build a notification system for approved adhoc requests, to eliminate manual checks.  > Agent to automatically detect newly approved requests  1. Agent will be triggered once the “Shop ID” column is filled, indicating that a request has been approved 2. Sends automated reminders for follow-up on " onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM198</div>
+                <div class="project-name">Adhoc Request Reminder Assistant</div>
+                <div class="project-pic">Claire Chiew</div>
+                <div class="project-impact">$500/yr</div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="Compile report on asset tracking, voucher usage, voucher costs  - Reduce ops manhours required to track and compile voucher costs and asset performance. - AI agent should be able to generate output from source data with raw performance data" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM125</div>
+                <div class="project-name">MariBank Asset & Voucher Consolidation</div>
+                <div class="project-pic">Xinying Owyongxy</div>
+            </div>
+</div>
 <div class="cell" data-domain="SPX" data-status="live" style="background:#bbf7d0">
 <div class="project" style="border-left-color:#f97316" data-impact="360000" data-domain="SPX" data-tooltip="Problem Statement: Every month around 1300+ parcels are being lost due to damaged/missing labels, miswritten TNs. Manual recovery efforts are time consuming and only yield a 20% to 30% success rate, leading to significant loss. SPX compensates buyers and seller for all these lost parcels.  Solution:" onclick="toggleHighlight(this)">
                 <div class="project-id">SGLLM117</div>
@@ -936,200 +1135,6 @@
                 <div class="project-id">SGLLM249</div>
                 <div class="project-name">RR All-in-One Script Generator</div>
                 <div class="project-pic">Tanushri J</div>
-            </div>
-</div>
-<div class="cell" data-domain="MKT" data-status="live" style="background:#bbf7d0">
-<div class="project" style="border-left-color:#8b5cf6" data-impact="139776" data-domain="MKT" data-tooltip="To help notify Seatalk PICs when brands have been successfully matched with creators. Details included in the message: 1. Creator Name 2. Stream Date & Time  3. Creator Delivery Address  4. Latest Delivery Date  To help compile the list of confirmed streams for each creator so that Seatalk PICs can " onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM64</div>
-                <div class="project-name">LS Brand Matching & Anchor Brand Match</div>
-                <div class="project-pic">Szeinn Tan</div>
-                <div class="project-impact">$139,776/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="67392" data-domain="MKT" data-tooltip="An automated scheduling system that enables talent managers to efficiently view, select, and confirm livestream time slots for creators." onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM82</div>
-                <div class="project-name">Livestream Matching (Match Creator to Brand directly via schedule)</div>
-                <div class="project-pic">Ian Kweekh, Kayla Angsq</div>
-                <div class="project-impact">$67,392/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="62899" data-domain="MKT" data-tooltip="Track KOL postings with affiliate links on Instagram, to determine content supply." onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM67</div>
-                <div class="project-name">Post Scrapping on Instagram</div>
-                <div class="project-pic">Pearlyn Teomw</div>
-                <div class="project-impact">$62,899/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="22378" data-domain="MKT" data-tooltip="Automate and streamline the MYOps affiliate payment workflow, reducing manual operational effort while improving accuracy, traceability, and control over payment processing." onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM255</div>
-                <div class="project-name">SG Affiliates Payment Automation</div>
-                <div class="project-pic">Iylia Tanmx</div>
-                <div class="project-impact">$22,378/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="14976" data-domain="MKT" data-tooltip="Competitive intel triangulated through multiple sources. BPO has to do recurring manual checks on VC discount and quantity by channel and type with specific personalization" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM83</div>
-                <div class="project-name">Crawl data tool</div>
-                <div class="project-pic">Yingyi Swee</div>
-                <div class="project-impact">$14,976/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="14400" data-domain="MKT" data-tooltip="To send activation form for brands to submit to RMs (BD) through SeaTalk, then to periodically check that submission has been made. To remind RMs trhough seatalk if submission has not been made yet. - Agent check on upcoming BAU Activations/campaigns based on Mall Tracker - Agent to send out the act" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM65</div>
-                <div class="project-name">Brand Activation Submission Reminder Assistant</div>
-                <div class="project-pic">Julian Chan</div>
-                <div class="project-impact">$14,400/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="13824" data-domain="MKT" data-tooltip="Process: Currently, campaigns teams secures deals from BDs to run initiatives such as Loss Leads (once a month for doubles) and Brand Boxes (twice a month for doubles + 15MMS). Utilises manual checking for each nominated deal to ensure it meets the entry criteria; process is highly time-consuming du" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM145</div>
-                <div class="project-name">Deals Curation</div>
-                <div class="project-pic">Julian Chan, Yingyi Swee</div>
-                <div class="project-impact">$13,824/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="12480" data-domain="MKT" data-tooltip="Alert users that vouchers are fully used / close to fully used to  (i) manage risk if there was qty input error or (ii) users can top up and adjust accordingly" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM37</div>
-                <div class="project-name">Voucher Usage Monitoring Agent</div>
-                <div class="project-pic">Ruixuan Chea</div>
-                <div class="project-impact">$12,480/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="12480" data-domain="MKT" data-tooltip="1. Help CS agents to answer basic L1 question for affiliates - example: account status, payment timeline, payment approval  2. Update bot to answer  3. Shorten SLA + improves manpower efficiency" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM68</div>
-                <div class="project-name">Affiliate CS Bot</div>
-                <div class="project-pic">Pearlyn Teomw</div>
-                <div class="project-impact">$12,480/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="9984" data-domain="MKT" data-tooltip="Problem statement: Some livestream initiatives require brands to activate AMS for affiliate participation, but in cases where AMS is not enabled, affiliates do not receive commissions from both the brand and the platform. This leads to escalations to TMs, who must rely on manual download boards to c" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM115</div>
-                <div class="project-name">Livestream Payment Crawling</div>
-                <div class="project-pic">Bryantiong Jy</div>
-                <div class="project-impact">$9,984/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="6250" data-domain="MKT" data-tooltip="AI to help SeaTalk PICs on incomplete EDM submissions" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM36</div>
-                <div class="project-name">PN Reminder Assistant</div>
-                <div class="project-pic">Calista Chiakt</div>
-                <div class="project-impact">$6,250/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="6250" data-domain="MKT" data-tooltip="AI to help SeaTalk PICs on incomplete EDM submissions" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM43</div>
-                <div class="project-name">EDM Reminder Assistant</div>
-                <div class="project-pic">Calista Chiakt</div>
-                <div class="project-impact">$6,250/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="6240" data-domain="MKT" data-tooltip="1. Help CS agents to answer basic L1 question for VIP - example: VIP sign up time, VIP coins to be earned, Coins to be reinstated for partial cancellation 2. Update bot to answer  3. Shorten SLA + improves manpower efficiency" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM89</div>
-                <div class="project-name">VIP CS Bot</div>
-                <div class="project-pic">Fuqi Chia</div>
-                <div class="project-impact">$6,240/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="4032" data-domain="MKT" data-tooltip="Mass submit forms via Seatalk prompt after PNs are approved" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM199</div>
-                <div class="project-name">PN Form Submission Bot</div>
-                <div class="project-pic">Ruixuan Chea</div>
-                <div class="project-impact">$4,032/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="3962" data-domain="MKT" data-tooltip="A chrome extension that helps autofill shopee voucher details from a request sheet, directly into the Promo Admin Portal  -Voucher display settings are excluded from the mass template, hence ops team have to manually key in the voucher details into the portal individiually. This extension helps to a" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM200</div>
-                <div class="project-name">MOPs Autofiller Chrome Extension</div>
-                <div class="project-pic">Anis Azmi, Aming Nabi</div>
-                <div class="project-impact">$3,962/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="3744" data-domain="MKT" data-tooltip="Weekly chase for RMs to input vouchers & deals for FBS Wed" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM116</div>
-                <div class="project-name">FBS Wed Chaser Bot</div>
-                <div class="project-pic">Ruixuan Chea</div>
-                <div class="project-impact">$3,744/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="3456" data-domain="MKT" data-tooltip="Agent that tracks run rate of vouchers (Quota vs Actuals) from Voucher Playbook sheet - Campaign PIC to input voucher details - Agent to monitor and update vouchers quota and actual usage on a regular cadence (ideally every 10-15 mins) - Agent flag to PICs trhough seatalk on vouchers that are close " onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM134</div>
-                <div class="project-name">Voucher Performance Tracker</div>
-                <div class="project-pic">Julian Chan</div>
-                <div class="project-impact">$3,456/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="2880" data-domain="MKT" data-tooltip="PN Approvals are currently manual and done through Seatalk.   Bot will help to approve PNs based on our current booking volume (data stored on google sheet) by:  - Day - Send base per day - Monthly PN Limit" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM69</div>
-                <div class="project-name">PN Approval Bot</div>
-                <div class="project-pic">Chelsea Chuasy, Calista Chiakt</div>
-                <div class="project-impact">$2,880/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="2880" data-domain="MKT" data-tooltip="Compile report on asset tracking, voucher usage, voucher costs  - Reduce ops manhours required to track and compile voucher costs and asset performance. - AI agent should be able to generate output from source data with raw performance data" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM125</div>
-                <div class="project-name">MariBank Asset & Voucher Consolidation</div>
-                <div class="project-pic">Xinying Owyongxy</div>
-                <div class="project-impact">$2,880/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="2496" data-domain="MKT" data-tooltip="Bot to automate campaign submission reminders:   - To scan through submission sheet based on required submission deadline  - Identifies missing or incomplete submission  - Bot to automatically sends reminder messages in the respective group chat, tagging BD PIC before submission deadline  - Bot to h" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM197</div>
-                <div class="project-name">Daily 12PM Submission Reminder Assistant</div>
-                <div class="project-pic">Shireen Shum</div>
-                <div class="project-impact">$2,496/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="1728" data-domain="MKT" data-tooltip="Bot to send to one single group chat.  >Bot reminder assistant to check if all columns are submitted, and to flag RMs if details are not submitted accordingly. Similar in concept to Brand Activation Submission Reminder Assistant.  Concept wise will be similar to Brand Activation Submission Reminder " onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM136</div>
-                <div class="project-name">AB/BP Mastersheet and Submission Reminder Assistant</div>
-                <div class="project-pic">Julian Chan</div>
-                <div class="project-impact">$1,728/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="1728" data-domain="MKT" data-tooltip="Skinny Banners:  - Bot can help to pull the information based on exposure plan and plot it correctly on the figma sheet - PICs can help to check if campaigns have been plotted correctly alongside the details Skinny Banners FIGMA: https://docs.google.com/spreadsheets/d/1V3C6xKPyA3RBORyOfwYUxzNIODgwiz" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM174</div>
-                <div class="project-name">Figma Assets Plotting - Skinny Banners & Loss Leads</div>
-                <div class="project-pic">Huishi Liow</div>
-                <div class="project-impact">$1,728/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="1440" data-domain="MKT" data-tooltip="EP Assistant to help remind and bump RMs on EP & SSV Nominations" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM39</div>
-                <div class="project-name">EP Assistant - Reminder on EP & SSV nominations</div>
-                <div class="project-pic">Amanda Lim</div>
-                <div class="project-impact">$1,440/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="1440" data-domain="MKT" data-tooltip="1. Agent to check each row and check if all necessary cells have been completed.  2. Agent to highlight what cells are incomplete and ping respective MKT functions PIC to complete details. 3. Agent to ping in Homepage assets deployment (MKT x MKT Ops) ST Group Chat)  Mastersheets DHC: <LINK> Popup: " onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM137</div>
-                <div class="project-name">Homepage Asset Submission Reminder</div>
-                <div class="project-pic">Julian Chan</div>
-                <div class="project-impact">$1,440/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="1248" data-domain="MKT" data-tooltip="AI to read based on what type of package and dates, then auto-plot into Banners Calendar 1. Agent to consolidate all activations that need Mall Assets into a master sheet 2. Agent to plot the assets based on mastersheet into A-2 Mall Calendar, in particular this sheet <LINK> 3. Rule based approach t" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM155</div>
-                <div class="project-name">Mall Assets Plotting Assistant</div>
-                <div class="project-pic">Julian Chan</div>
-                <div class="project-impact">$1,248/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="1248" data-domain="MKT" data-tooltip="- Bot to detect which rows have mission info - Send daily reminders and tag PICs on SeaTalk with campaign name & list down what details are missing D-5 of live date" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM170</div>
-                <div class="project-name">Redirection Tasks Reminder Bot for both Spin & Farm</div>
-                <div class="project-pic">Angeline Chong</div>
-                <div class="project-impact">$1,248/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="1248" data-domain="MKT" data-tooltip="- Bot to send daily reminder to set up or QC to respective PICs D-3 of live date" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM171</div>
-                <div class="project-name">Redirection Tasks Set Up & QC reminder for both Spin & Farm</div>
-                <div class="project-pic">Ilhamsyah Chu</div>
-                <div class="project-impact">$1,248/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="1196" data-domain="MKT" data-tooltip="Bot monitors Request Tracker tab in SG Whatsapp Request tracker Google Sheet and prepares the required reminder messages for PICs in SeaTalk groupchat  #1: Monthly M+1 reminder > Send reminder on D25 of M0 (or preceding Friday if 25th falls on weekend) to PICs to provide required information by D28 " onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM274</div>
-                <div class="project-name">WA Request Reminder Bot</div>
-                <div class="project-pic">Nellie Limjj</div>
-                <div class="project-impact">$1,196/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="720" data-domain="MKT" data-tooltip="3 Reminder bots that triggers a chaser to RMs D-5 to D-1 before campaign date to get them to nominate more DDs and SSVs. This will also be helpful for SVIP as it ensures that early access has sufficient DDs and SSVs nominated" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM95</div>
-                <div class="project-name">15, 25, DD SSV DD Progress Check Bot</div>
-                <div class="project-pic">Ruixuan Chea</div>
-                <div class="project-impact">$720/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="576" data-domain="MKT" data-tooltip="CR submission reminder for campaigns >> weekly reminder bot for BC to submit CR briefs in time for 15/25/DD  essentially we want to create a reminder bot that will 1. Automatically crawl the BC CR request sheet 28D/21D/14D before the spike day  2. Check for a list of keywords such as &quot;Campaign " onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM138</div>
-                <div class="project-name">CR submission reminder bot</div>
-                <div class="project-pic">Chujyh Ting</div>
-                <div class="project-impact">$576/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="500" data-domain="MKT" data-tooltip="To build a notification system for approved adhoc requests, to eliminate manual checks.  > Agent to automatically detect newly approved requests  1. Agent will be triggered once the “Shop ID” column is filled, indicating that a request has been approved 2. Sends automated reminders for follow-up on " onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM198</div>
-                <div class="project-name">Adhoc Request Reminder Assistant</div>
-                <div class="project-pic">Claire Chiew</div>
-                <div class="project-impact">$500/yr</div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="288" data-domain="MKT" data-tooltip="To automate ShopeeVIP invoice creation for CS/MKT  > Bot will pull user's subscription details, fill in, and create a PDF copy of invoice" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM275</div>
-                <div class="project-name">ShopeeVIP Invoice Bot</div>
-                <div class="project-pic">Fuqi Chia</div>
-                <div class="project-impact">$288/yr</div>
             </div>
 </div>
 <div class="cell" data-domain="BD" data-status="live" style="background:#bbf7d0">
@@ -1552,6 +1557,146 @@
 <div class="cell" data-domain="BI" data-status="live" style="background:#bbf7d0">
 </div>
 <div class="status-label" data-status="cancelled">Cancelled <span class="count-badge" style="margin-left:5px">40</span></div>
+<div class="cell" data-domain="MKT" data-status="cancelled" style="background:#fecaca">
+<div class="project" style="border-left-color:#8b5cf6" data-impact="5760" data-domain="MKT" data-tooltip="Our goal is to implement a workflow that fully automates the process, covering everything from comment extraction to the agent's sentiment and topic classification. By doing so, we will free up 20 person-hours per month, significantly expand the comment sample size, that enable faster identification" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM119</div>
+                <div class="project-name">Sentiment Analysis</div>
+                <div class="project-pic">Xinru Dong</div>
+                <div class="project-impact">$5,760/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="2496" data-domain="MKT" data-tooltip="Generate weekly insights on PN performance to share with MKT PICs - WoW performance by PN Types - Top posts by PN Types" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM86</div>
+                <div class="project-name">Weekly PN Insights Report</div>
+                <div class="project-pic">Chelsea Chuasy, Calista Chiakt</div>
+                <div class="project-impact">$2,496/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="2496" data-domain="MKT" data-tooltip="Help CS agents to follow SOP and identify next steps for basic queries - eg:  - What are the things to check when user is unable to checkout with MSA/MCC - Pull out voucher T&Cs for quick reference" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM90</div>
+                <div class="project-name">MariBank CS Bot</div>
+                <div class="project-pic">Not assigned</div>
+                <div class="project-impact">$2,496/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="2304" data-domain="MKT" data-tooltip="AI Assistant to help manage and QC EP/SSV nominations: (i) check pricing accuracy & mechanics, (ii) track status of nominations, (iii) evaluate quality of nominated EPs, (iv) flagging of conflicting FD or DD campaigns running concurrently" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM40</div>
+                <div class="project-name">EP Assistant - QC on EP & SSV nominations</div>
+                <div class="project-pic">Amanda Lim</div>
+                <div class="project-impact">$2,304/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="1728" data-domain="MKT" data-tooltip="AI to assist in reviewing voucher nominations and approve based on set critieria." onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM45</div>
+                <div class="project-name">Seller Voucher Selection QC for Games</div>
+                <div class="project-pic">Angeline Chong</div>
+                <div class="project-impact">$1,728/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="1152" data-domain="MKT" data-tooltip="Generate effective PNs based on events running daily, by order of priority set by MKT PICs. This would allow faster allocation & mass creation of PNs instead of individually, saving hours. e.g. > PIC inputs of all game dates, event & rewards > AI allocates based on what event is running on that day " onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM84</div>
+                <div class="project-name">Push Notification Generation bot</div>
+                <div class="project-pic">Angeline Chong, Yueyue Zhang</div>
+                <div class="project-impact">$1,152/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="576" data-domain="MKT" data-tooltip="AI assistant to manage EP/SSV nominations based on defined criteria, including: (i) validating pricing accuracy and mechanics, (ii) tracking nomination status, (iii) assessing the quality of nominated EPs, and (iv) flagging conflicts with concurrent FD or DD campaigns." onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM88</div>
+                <div class="project-name">VIP EP Assistant - QC on EP & SSV nominations</div>
+                <div class="project-pic">Fuqi Chia</div>
+                <div class="project-impact">$576/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="AI to help generate real-time Video data at an affiliate level in terms of content generation (number of video posts) and conversion (ADO & ADG) with WoW and MoM views, and transform into key summary reports" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM41</div>
+                <div class="project-name">Real Time Tracker for Shopee Video </div>
+                <div class="project-pic">Alvin Teoyk</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="AI to Suggest initial draft of optimized daily voucher plan based on existing platform and voucher usage trends" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM44</div>
+                <div class="project-name">FBS Voucher Planning Assistant</div>
+                <div class="project-pic">Trisstan Dodwell</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="AI to send template email to KOLs that did not hit video KPIs" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM46</div>
+                <div class="project-name">Automated Email Template for Shopee Video</div>
+                <div class="project-pic">Alvin Teoyk</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="- To help notify SeaTalk PICs on incomplete details for Live MKT assets stored on google sheet every Friday / Monday.   - To compile list of brands with marketing exposures to Seatalk PICs every Tuesday & on adhoc basis as and when required." onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM66</div>
+                <div class="project-name">Live Marketing Assets </div>
+                <div class="project-pic">Szeinn Tan</div>
+                <div class="project-impact"> <span class="project-eta">[ETA:31 Dec 25]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="Phase 1: A bot that provides update on key metrics based on Mall Lever Tracker to Seatalk Group. This would give us daily updates on the overally performance (RR) of key Mall pillars and initiatives.  Phase 2: The bot would be able to recommend solutions/ next course of action when certain key metri" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM85</div>
+                <div class="project-name">Mall Levers Daily Update bot</div>
+                <div class="project-pic">Julian Chan</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="1. Brand Package Open for Application - Send scheduled email to RMs. - Send scheduled PN to sellers. 2. Brand Package Reminder for Seller Sign-Up - Sends reminder for sign up actions to both RMs and sellers at scheduled time. 3. Brand Package Outcome Update - Updates placeholder and user ruleset in " onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM120</div>
+                <div class="project-name">Reminder & Update for Brand Package Applications</div>
+                <div class="project-pic">Not assigned</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="Voucher usage tracking (real-time) - Consolidate all games voucher performance on a monthly basis" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM121</div>
+                <div class="project-name">Voucher Performance Tracking</div>
+                <div class="project-pic">Not assigned</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="Q&A bot to support with CS queries from new to SPL/MariBank customers on new user voucher issues. AI to help comb through customer orders to identify if customer is a new SPL or MariBank user and provide assessment on whether new user vouchers valid for them." onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM122</div>
+                <div class="project-name">CS Management of New Monee Customers</div>
+                <div class="project-pic">Not assigned</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="Look through customer service conversations/emails to detect rising negative sentiment trends or friction points (e.g., “voucher not working”, “payment failed”), then use those insights to adjust campaigns or FAQ" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM123</div>
+                <div class="project-name">Monee Sentiment Analysis</div>
+                <div class="project-pic">Not assigned</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="Compile all MariBank costs for reporting to MariBank finance  -Reduce ops manhours to compile voucher costs - AI agent should be able to generate output from source data" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM126</div>
+                <div class="project-name">MariBank Cost Consolidation</div>
+                <div class="project-pic">Not assigned</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="To track the utilisation of bank voucher funding and send monthly reminders for any unused funds." onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM127</div>
+                <div class="project-name">Bank funding Monitoring</div>
+                <div class="project-pic">Not assigned</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="OM has an upcoming Regional initiative, Item Selection Test, which repurpose Shopee Video content for out-of-app ads.   This process runs biweekly, covering ~30 SKUs and ~100 videos per round , with each round taking 1-2 hours. If successful, we aim to scale this project, which will result in expone" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM131</div>
+                <div class="project-name">Item Selection Test Screener</div>
+                <div class="project-pic">Not assigned</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="Reply to prompts / send periodic alerts on voucher usage (i) Update PICs on voucher usage and quantity left - Send an alert on GC every time 10% of qty is utilised and when fully utilised." onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM132</div>
+                <div class="project-name">Voucher Quantity Update Bot</div>
+                <div class="project-pic">Not assigned</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="Able to extract the brands/sellers logo from the source bank and download from Seatalk directly" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM135</div>
+                <div class="project-name">Centralized Asset Repository</div>
+                <div class="project-pic">Not assigned</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="[Affiliate/KOL] Identify and build a database of KOLs across platforms (IG, TikTok, XHS, etc.) by follower tiers, automating the hitlist of non-Shopee affiliates and reducing manual search effort on the affiliate portal." onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM140</div>
+                <div class="project-name">KOL Acquisition</div>
+                <div class="project-pic">Not assigned</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="To build a system where emails are monitored and maintained by bots, to reduce manual back and forth from MKT ops.  > Agent to identify if the affiliate is NEW or existing vendor in our vendor system; and then generate an email prompt template > System can also identify if invoice received has error" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM272</div>
+                <div class="project-name">PR/PO Chrome Extension</div>
+                <div class="project-pic">Jerica Wongtx</div>
+                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+</div>
 <div class="cell" data-domain="SPX" data-status="cancelled" style="background:#fecaca">
 <div class="project" style="border-left-color:#f97316" data-impact="12000" data-domain="SPX" data-tooltip="Recommends SPX Locker order capacity to deal with order fluctuations" onclick="toggleHighlight(this)">
                 <div class="project-id">SGLLM49</div>
@@ -1608,146 +1753,6 @@
                 <div class="project-name">Listing review - Quality reviews</div>
                 <div class="project-pic">Shangkari</div>
                 <div class="project-impact"> <span class="project-eta">[ETA:30 Jun 26]</span></div>
-            </div>
-</div>
-<div class="cell" data-domain="MKT" data-status="cancelled" style="background:#fecaca">
-<div class="project" style="border-left-color:#8b5cf6" data-impact="6240" data-domain="MKT" data-tooltip="To build a system where emails are monitored and maintained by bots, to reduce manual back and forth from MKT ops.  > Agent to identify if the affiliate is NEW or existing vendor in our vendor system; and then generate an email prompt template > System can also identify if invoice received has error" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM272</div>
-                <div class="project-name">PR/PO Chrome Extension</div>
-                <div class="project-pic">Jerica Wongtx</div>
-                <div class="project-impact">$6,240/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="5760" data-domain="MKT" data-tooltip="Our goal is to implement a workflow that fully automates the process, covering everything from comment extraction to the agent's sentiment and topic classification. By doing so, we will free up 20 person-hours per month, significantly expand the comment sample size, that enable faster identification" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM119</div>
-                <div class="project-name">Sentiment Analysis</div>
-                <div class="project-pic">Xinru Dong</div>
-                <div class="project-impact">$5,760/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="3456" data-domain="MKT" data-tooltip="[Affiliate/KOL] Identify and build a database of KOLs across platforms (IG, TikTok, XHS, etc.) by follower tiers, automating the hitlist of non-Shopee affiliates and reducing manual search effort on the affiliate portal." onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM140</div>
-                <div class="project-name">KOL Acquisition</div>
-                <div class="project-pic">Not assigned</div>
-                <div class="project-impact">$3,456/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="2880" data-domain="MKT" data-tooltip="Reply to prompts / send periodic alerts on voucher usage (i) Update PICs on voucher usage and quantity left - Send an alert on GC every time 10% of qty is utilised and when fully utilised." onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM132</div>
-                <div class="project-name">Voucher Quantity Update Bot</div>
-                <div class="project-pic">Not assigned</div>
-                <div class="project-impact">$2,880/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="2496" data-domain="MKT" data-tooltip="Generate weekly insights on PN performance to share with MKT PICs - WoW performance by PN Types - Top posts by PN Types" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM86</div>
-                <div class="project-name">Weekly PN Insights Report</div>
-                <div class="project-pic">Chelsea Chuasy, Calista Chiakt</div>
-                <div class="project-impact">$2,496/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="2496" data-domain="MKT" data-tooltip="Help CS agents to follow SOP and identify next steps for basic queries - eg:  - What are the things to check when user is unable to checkout with MSA/MCC - Pull out voucher T&Cs for quick reference" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM90</div>
-                <div class="project-name">MariBank CS Bot</div>
-                <div class="project-pic">Not assigned</div>
-                <div class="project-impact">$2,496/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="2496" data-domain="MKT" data-tooltip="To track the utilisation of bank voucher funding and send monthly reminders for any unused funds." onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM127</div>
-                <div class="project-name">Bank funding Monitoring</div>
-                <div class="project-pic">Not assigned</div>
-                <div class="project-impact">$2,496/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="2496" data-domain="MKT" data-tooltip="Able to extract the brands/sellers logo from the source bank and download from Seatalk directly" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM135</div>
-                <div class="project-name">Centralized Asset Repository</div>
-                <div class="project-pic">Not assigned</div>
-                <div class="project-impact">$2,496/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="2304" data-domain="MKT" data-tooltip="AI Assistant to help manage and QC EP/SSV nominations: (i) check pricing accuracy & mechanics, (ii) track status of nominations, (iii) evaluate quality of nominated EPs, (iv) flagging of conflicting FD or DD campaigns running concurrently" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM40</div>
-                <div class="project-name">EP Assistant - QC on EP & SSV nominations</div>
-                <div class="project-pic">Amanda Lim</div>
-                <div class="project-impact">$2,304/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="1728" data-domain="MKT" data-tooltip="AI to assist in reviewing voucher nominations and approve based on set critieria." onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM45</div>
-                <div class="project-name">Seller Voucher Selection QC for Games</div>
-                <div class="project-pic">Angeline Chong</div>
-                <div class="project-impact">$1,728/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="1248" data-domain="MKT" data-tooltip="Voucher usage tracking (real-time) - Consolidate all games voucher performance on a monthly basis" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM121</div>
-                <div class="project-name">Voucher Performance Tracking</div>
-                <div class="project-pic">Not assigned</div>
-                <div class="project-impact">$1,248/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="1248" data-domain="MKT" data-tooltip="Q&A bot to support with CS queries from new to SPL/MariBank customers on new user voucher issues. AI to help comb through customer orders to identify if customer is a new SPL or MariBank user and provide assessment on whether new user vouchers valid for them." onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM122</div>
-                <div class="project-name">CS Management of New Monee Customers</div>
-                <div class="project-pic">Not assigned</div>
-                <div class="project-impact">$1,248/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="1248" data-domain="MKT" data-tooltip="Look through customer service conversations/emails to detect rising negative sentiment trends or friction points (e.g., “voucher not working”, “payment failed”), then use those insights to adjust campaigns or FAQ" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM123</div>
-                <div class="project-name">Monee Sentiment Analysis</div>
-                <div class="project-pic">Not assigned</div>
-                <div class="project-impact">$1,248/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="1152" data-domain="MKT" data-tooltip="Generate effective PNs based on events running daily, by order of priority set by MKT PICs. This would allow faster allocation & mass creation of PNs instead of individually, saving hours. e.g. > PIC inputs of all game dates, event & rewards > AI allocates based on what event is running on that day " onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM84</div>
-                <div class="project-name">Push Notification Generation bot</div>
-                <div class="project-pic">Angeline Chong, Yueyue Zhang</div>
-                <div class="project-impact">$1,152/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="1152" data-domain="MKT" data-tooltip="1. Brand Package Open for Application - Send scheduled email to RMs. - Send scheduled PN to sellers. 2. Brand Package Reminder for Seller Sign-Up - Sends reminder for sign up actions to both RMs and sellers at scheduled time. 3. Brand Package Outcome Update - Updates placeholder and user ruleset in " onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM120</div>
-                <div class="project-name">Reminder & Update for Brand Package Applications</div>
-                <div class="project-pic">Not assigned</div>
-                <div class="project-impact">$1,152/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="1152" data-domain="MKT" data-tooltip="OM has an upcoming Regional initiative, Item Selection Test, which repurpose Shopee Video content for out-of-app ads.   This process runs biweekly, covering ~30 SKUs and ~100 videos per round , with each round taking 1-2 hours. If successful, we aim to scale this project, which will result in expone" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM131</div>
-                <div class="project-name">Item Selection Test Screener</div>
-                <div class="project-pic">Not assigned</div>
-                <div class="project-impact">$1,152/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="576" data-domain="MKT" data-tooltip="AI assistant to manage EP/SSV nominations based on defined criteria, including: (i) validating pricing accuracy and mechanics, (ii) tracking nomination status, (iii) assessing the quality of nominated EPs, and (iv) flagging conflicts with concurrent FD or DD campaigns." onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM88</div>
-                <div class="project-name">VIP EP Assistant - QC on EP & SSV nominations</div>
-                <div class="project-pic">Fuqi Chia</div>
-                <div class="project-impact">$576/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="576" data-domain="MKT" data-tooltip="Compile all MariBank costs for reporting to MariBank finance  -Reduce ops manhours to compile voucher costs - AI agent should be able to generate output from source data" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM126</div>
-                <div class="project-name">MariBank Cost Consolidation</div>
-                <div class="project-pic">Not assigned</div>
-                <div class="project-impact">$576/yr <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="AI to help generate real-time Video data at an affiliate level in terms of content generation (number of video posts) and conversion (ADO & ADG) with WoW and MoM views, and transform into key summary reports" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM41</div>
-                <div class="project-name">Real Time Tracker for Shopee Video </div>
-                <div class="project-pic">Alvin Teoyk</div>
-                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="AI to Suggest initial draft of optimized daily voucher plan based on existing platform and voucher usage trends" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM44</div>
-                <div class="project-name">FBS Voucher Planning Assistant</div>
-                <div class="project-pic">Trisstan Dodwell</div>
-                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="AI to send template email to KOLs that did not hit video KPIs" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM46</div>
-                <div class="project-name">Automated Email Template for Shopee Video</div>
-                <div class="project-pic">Alvin Teoyk</div>
-                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="- To help notify SeaTalk PICs on incomplete details for Live MKT assets stored on google sheet every Friday / Monday.   - To compile list of brands with marketing exposures to Seatalk PICs every Tuesday & on adhoc basis as and when required." onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM66</div>
-                <div class="project-name">Live Marketing Assets </div>
-                <div class="project-pic">Szeinn Tan</div>
-                <div class="project-impact"> <span class="project-eta">[ETA:31 Dec 25]</span></div>
-            </div>
-<div class="project" style="border-left-color:#8b5cf6" data-impact="0" data-domain="MKT" data-tooltip="Phase 1: A bot that provides update on key metrics based on Mall Lever Tracker to Seatalk Group. This would give us daily updates on the overally performance (RR) of key Mall pillars and initiatives.  Phase 2: The bot would be able to recommend solutions/ next course of action when certain key metri" onclick="toggleHighlight(this)">
-                <div class="project-id">SGLLM85</div>
-                <div class="project-name">Mall Levers Daily Update bot</div>
-                <div class="project-pic">Julian Chan</div>
-                <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
             </div>
 </div>
 <div class="cell" data-domain="BD" data-status="cancelled" style="background:#fecaca">
