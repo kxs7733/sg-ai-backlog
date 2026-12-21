@@ -53,15 +53,15 @@
 </head>
 <body>
     <h1>SG AI Projects Backlog</h1>
-    <p class="subtitle">Total Impact: $3,048,822/yr | Live Projects: $2,321,005/yr <span class="highlight-total" id="highlight-total"></span></p>
-    <p style="text-align:center;color:#9ca3af;font-size:11px;margin-bottom:10px;">last updated 21122026 03:41 hrs</p>
+    <p class="subtitle">Total Impact: $3,070,142/yr | Live Projects: $2,321,005/yr <span class="highlight-total" id="highlight-total"></span></p>
+    <p style="text-align:center;color:#9ca3af;font-size:11px;margin-bottom:10px;">last updated 22122026 06:47 hrs</p>
 
     <div class="filter-bar">
         <label for="domain-filter">Filter by Domain:</label>
         <select id="domain-filter" onchange="filterDomain(this.value)">
             <option value="all">All Domains</option>
             <option value="SPX">SPX (23 projects, $706,648/yr, Live: $638,488)</option>
-            <option value="OPS">OPS (64 projects, $619,994/yr, Live: $445,114)</option>
+            <option value="OPS">OPS (66 projects, $641,314/yr, Live: $445,114)</option>
             <option value="MKT">MKT (80 projects, $588,537/yr, Live: $446,731)</option>
             <option value="BD">BD (72 projects, $496,071/yr, Live: $335,512)</option>
             <option value="SBS">SBS (11 projects, $326,525/yr, Live: $292,685)</option>
@@ -72,7 +72,7 @@
     </div>
     <div class="legend" id="legend">
 <div class="legend-item" data-domain="SPX"><div class="legend-color" style="background:#f97316"></div>SPX ($706,648/yr, Live: $638,488, 23 projects)</div>
-<div class="legend-item" data-domain="OPS"><div class="legend-color" style="background:#3b82f6"></div>OPS ($619,994/yr, Live: $445,114, 64 projects)</div>
+<div class="legend-item" data-domain="OPS"><div class="legend-color" style="background:#3b82f6"></div>OPS ($641,314/yr, Live: $445,114, 66 projects)</div>
 <div class="legend-item" data-domain="MKT"><div class="legend-color" style="background:#8b5cf6"></div>MKT ($588,537/yr, Live: $446,731, 80 projects)</div>
 <div class="legend-item" data-domain="BD"><div class="legend-color" style="background:#10b981"></div>BD ($496,071/yr, Live: $335,512, 72 projects)</div>
 <div class="legend-item" data-domain="SBS"><div class="legend-color" style="background:#6b7280"></div>SBS ($326,525/yr, Live: $292,685, 11 projects)</div>
@@ -84,7 +84,7 @@
 <div class="header-row">
 <div class="header-cell" data-domain="status">Status</div>
 <div class="header-cell" data-domain="SPX">SPX<div class="impact">$706,648/yr (Live: $638,488)</div><div class="highlight-impact" id="hi-SPX"></div></div>
-<div class="header-cell" data-domain="OPS">OPS<div class="impact">$619,994/yr (Live: $445,114)</div><div class="highlight-impact" id="hi-OPS"></div></div>
+<div class="header-cell" data-domain="OPS">OPS<div class="impact">$641,314/yr (Live: $445,114)</div><div class="highlight-impact" id="hi-OPS"></div></div>
 <div class="header-cell" data-domain="MKT">MKT<div class="impact">$588,537/yr (Live: $446,731)</div><div class="highlight-impact" id="hi-MKT"></div></div>
 <div class="header-cell" data-domain="BD">BD<div class="impact">$496,071/yr (Live: $335,512)</div><div class="highlight-impact" id="hi-BD"></div></div>
 <div class="header-cell" data-domain="SBS">SBS<div class="impact">$326,525/yr (Live: $292,685)</div><div class="highlight-impact" id="hi-SBS"></div></div>
@@ -307,7 +307,7 @@
                 <div class="project-impact"> <span class="project-eta">[ETA tbc]</span></div>
             </div>
 </div>
-<div class="status-label" data-status="poc">POC <span class="count-badge" style="margin-left:5px">6</span></div>
+<div class="status-label" data-status="poc">POC <span class="count-badge" style="margin-left:5px">8</span></div>
 <div class="cell" data-domain="SPX" data-status="poc" style="background:#fef3c7">
 <div class="project" style="border-left-color:#f97316" data-impact="5760" data-domain="SPX" data-tooltip="To suggest fleet supervisors on driver replacement when driver absent to minimize human judgement and error" onclick="toggleHighlight(this)">
                 <div class="project-id">SGLLM08</div>
@@ -328,6 +328,18 @@
                 <div class="project-name">BCRS - Beverage Container Recycling Scheme</div>
                 <div class="project-pic">Alan Leehw, Joel Lee</div>
                 <div class="project-impact">$30,000/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#3b82f6" data-impact="12449" data-domain="OPS" data-tooltip="Bot to automatically create and dispatch the reinstatement voucher (the duplication of the original voucher) when the agent triggers the request in the In-house system" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM286</div>
+                <div class="project-name">CS Voucher Reinstatement</div>
+                <div class="project-pic">Sumithra Shanmugam</div>
+                <div class="project-impact">$12,449/yr <span class="project-eta">[ETA tbc]</span></div>
+            </div>
+<div class="project" style="border-left-color:#3b82f6" data-impact="8871" data-domain="OPS" data-tooltip="Bot to automatically create and dispatch the compensation voucher when the agent triggers the request in the In-house system" onclick="toggleHighlight(this)">
+                <div class="project-id">SGLLM285</div>
+                <div class="project-name">CS Voucher Compensation</div>
+                <div class="project-pic">Sumithra Shanmugam</div>
+                <div class="project-impact">$8,871/yr <span class="project-eta">[ETA tbc]</span></div>
             </div>
 <div class="project" style="border-left-color:#3b82f6" data-impact="5928" data-domain="OPS" data-tooltip="AI tool to QC photo proof + dashboard tracking of RR invalid ePOOH due to buyer's fault" onclick="toggleHighlight(this)">
                 <div class="project-id">SGLLM147</div>
